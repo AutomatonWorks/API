@@ -1,0 +1,335 @@
+{
+  "_comment_": "Do not edit by hand.",
+  "schema": 1,
+  "game": "hsr",
+  "version": "4.7",
+  "revision": 1,
+  "name": "Now, Lay Laughter to All Stars",
+  "patch": {
+    "start": 1794348000,
+    "end": 1797976800,
+    "days": 42,
+    "maintenance_hours": 5,
+    "predownload": {
+      "start": 1794204000,
+      "end": 1794348000
+    }
+  },
+  "upcoming": null,
+  "events": [
+    {
+      "id": "aptitude-showcase-character-trial-event",
+      "kind": "banner",
+      "title": "\"Aptitude Showcase\" Character Trial Event",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "server": "2026-12-22T15:00"
+      },
+      "post_id": "47618004"
+    },
+    {
+      "id": "aptitude-showcase-character-trial-event",
+      "kind": "banner",
+      "title": "\"Aptitude Showcase\" Character Trial Event",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "server": "2026-12-02T11:59"
+      },
+      "post_id": "47385253"
+    },
+    {
+      "id": "contract-shop-update",
+      "kind": "store",
+      "title": "Contract Shop Update",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "utc": 1797969540
+      },
+      "post_id": "47252649"
+    },
+    {
+      "id": "cosmic-aesthetics-phantasia-showstage",
+      "kind": "event",
+      "title": "Cosmic Aesthetics: Phantasia Showstage",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "utc": 1797969540
+      },
+      "post_id": "47394097"
+    },
+    {
+      "id": "event-warp-phase-i",
+      "kind": "banner",
+      "title": "Event Warp: Phase I",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "server": "2026-12-22T15:00"
+      },
+      "post_id": "47385253"
+    },
+    {
+      "id": "event-warp-phase-i",
+      "kind": "banner",
+      "title": "Event Warp: Phase I",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "server": "2026-12-02T11:59"
+      },
+      "post_id": "47385253"
+    },
+    {
+      "id": "event-warp-phase-ii",
+      "kind": "banner",
+      "title": "Event Warp: Phase II",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "server": "2026-12-22T15:00"
+      },
+      "post_id": "47618004"
+    },
+    {
+      "id": "grab-your-opening-gifts",
+      "kind": "event",
+      "title": "Grab Your Opening Gifts",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "utc": 1797976740
+      },
+      "post_id": "47252072"
+    },
+    {
+      "id": "interastral-peace-gala-road-to-fame",
+      "kind": "event",
+      "title": "Interastral Peace Gala: Road to Fame",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "utc": 1797969540
+      },
+      "post_id": "47394097"
+    },
+    {
+      "id": "limited-time-pack-special-pass-exclusive-giftbox",
+      "kind": "store",
+      "title": "Limited-Time Pack \"Special Pass Exclusive Giftbox\"",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "utc": 1797969540
+      },
+      "post_id": "47252649"
+    },
+    {
+      "id": "limited-time-pack-special-ticket",
+      "kind": "store",
+      "title": "Limited-Time Pack \"Special Ticket\"",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "utc": 1797969540
+      },
+      "post_id": "47252649"
+    },
+    {
+      "id": "limited-time-pack-trailblaze-assistance",
+      "kind": "store",
+      "title": "Limited-Time Pack \"Trailblaze Assistance\"",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "utc": 1797969540
+      },
+      "post_id": "47252649"
+    },
+    {
+      "id": "myriad-symphony",
+      "kind": "event",
+      "title": "Myriad Symphony",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "utc": 1797969540
+      },
+      "post_id": "47394097"
+    },
+    {
+      "id": "nameless-honor-update",
+      "kind": "event",
+      "title": "\"Nameless Honor\" Update",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "server": "2026-12-21T03:59"
+      },
+      "post_id": "47351677"
+    },
+    {
+      "id": "phantasia-showstage-outfit-draw",
+      "kind": "store",
+      "title": "\"Phantasia Showstage\" Outfit Draw",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "utc": 1797969540
+      },
+      "post_id": "47252509"
+    },
+    {
+      "id": "relic-recon",
+      "kind": "event",
+      "title": "Relic Recon",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "utc": 1797969540
+      },
+      "post_id": "47394097"
+    },
+    {
+      "id": "relic-recon-participate-to-get-5-star-15-relics",
+      "kind": "event",
+      "title": "Relic Recon: Participate to get 5-star +15 Relics!",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "utc": 1797969540
+      },
+      "post_id": "47375703"
+    },
+    {
+      "id": "the-fluffy-movie-overheated",
+      "kind": "event",
+      "title": "The Fluffy Movie: Overheated",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "utc": 1797969540
+      },
+      "post_id": "47394097"
+    },
+    {
+      "id": "the-player-return-web-event-come-with-me-take-the-journey-is-now-available-participate-to-obtain-up-to-480-stellar-jades-and-more",
+      "kind": "event",
+      "title": "The player return web event \"Come With Me, Take the Journey\" is now available. Participate to obtain up to 480 Stellar Jades and more!",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "utc": 1797976800
+      },
+      "post_id": "47396790"
+    },
+    {
+      "id": "astral-express-strategy-guide-website-update-version-4-7-strategy-guides-contest-event-is-in-full-swing",
+      "kind": "event",
+      "title": "\"Astral Express Strategy Guide\" Website Update: Version 4.7 Strategy Guides Contest Event Is In Full Swing!",
+      "start": {
+        "utc": 1794376800
+      },
+      "end": {
+        "utc": 1797955140
+      },
+      "post_id": "47464625"
+    },
+    {
+      "id": "gameplay",
+      "kind": "event",
+      "title": "Gameplay",
+      "start": {
+        "server": "2026-11-16T04:00"
+      },
+      "end": {
+        "server": "2026-12-28T03:59"
+      },
+      "post_id": "47394097"
+    },
+    {
+      "id": "PlanarFissure",
+      "kind": "bounty",
+      "title": "Planar Fissure Event: Planar Ornaments Drop Rate Doubled for a Limited Time",
+      "multiplier": 2,
+      "start": {
+        "server": "2026-11-23T04:00"
+      },
+      "end": {
+        "server": "2026-12-07T03:59"
+      },
+      "post_id": "47526861"
+    },
+    {
+      "id": "gameplay",
+      "kind": "event",
+      "title": "Gameplay",
+      "start": {
+        "server": "2026-11-30T04:00"
+      },
+      "end": {
+        "server": "2027-01-11T03:59"
+      },
+      "post_id": "47394097"
+    },
+    {
+      "id": "aptitude-showcase-character-trial-event",
+      "kind": "banner",
+      "title": "\"Aptitude Showcase\" Character Trial Event",
+      "start": {
+        "server": "2026-12-02T12:00"
+      },
+      "end": {
+        "server": "2026-12-22T15:00"
+      },
+      "post_id": "47618004"
+    },
+    {
+      "id": "event-warp-phase-ii",
+      "kind": "banner",
+      "title": "Event Warp: Phase II",
+      "start": {
+        "server": "2026-12-02T12:00"
+      },
+      "end": {
+        "server": "2026-12-22T15:00"
+      },
+      "post_id": "47618004"
+    },
+    {
+      "id": "gameplay",
+      "kind": "event",
+      "title": "Gameplay",
+      "start": {
+        "server": "2026-12-14T04:00"
+      },
+      "end": {
+        "server": "2027-01-25T03:59"
+      },
+      "post_id": "47394097"
+    }
+  ],
+  "updated_at": "2026-12-01T23:23:41+00:00"
+}

@@ -1,0 +1,286 @@
+{
+  "_comment_": "Do not edit by hand.",
+  "schema": 1,
+  "game": "gi",
+  "version": "7.2",
+  "revision": 1,
+  "name": "Hour of Ruin",
+  "patch": {
+    "start": 1793743200,
+    "end": 1797372000,
+    "days": 42,
+    "maintenance_hours": 5,
+    "predownload": {
+      "start": 1793589005,
+      "end": 1793743200
+    }
+  },
+  "upcoming": null,
+  "events": [
+    {
+      "id": "chanson-of-many-waters",
+      "kind": "banner",
+      "title": "Chanson of Many Waters",
+      "start": {
+        "utc": 1793743200
+      },
+      "end": {
+        "server": "2026-11-24T17:59"
+      },
+      "post_id": "47284168"
+    },
+    {
+      "id": "chronicle-of-polyphony",
+      "kind": "event",
+      "title": "Chronicle of Polyphony",
+      "start": {
+        "utc": 1793743200
+      },
+      "end": {
+        "server": "2026-12-14T03:59"
+      },
+      "post_id": "47297661"
+    },
+    {
+      "id": "complete-the-archon-quest-hour-of-ruin-within-the-specified-duration-to-obtain-additional-primogems-character-ascension-materials-and-other-rewards",
+      "kind": "event",
+      "title": "Complete the Archon Quest \"Hour of Ruin\" Within the Specified Duration to Obtain Additional Primogems, Character Ascension Materials, and Other Rewards",
+      "start": {
+        "utc": 1793743200
+      },
+      "end": {
+        "server": "2026-12-15T14:59"
+      },
+      "post_id": "47284167"
+    },
+    {
+      "id": "epitome-invocation",
+      "kind": "banner",
+      "title": "Epitome Invocation",
+      "start": {
+        "utc": 1793743200
+      },
+      "end": {
+        "server": "2026-11-24T17:59"
+      },
+      "post_id": "47284168"
+    },
+    {
+      "id": "myriad-patterns-unfold",
+      "kind": "banner",
+      "title": "Myriad Patterns Unfold",
+      "start": {
+        "utc": 1793743200
+      },
+      "end": {
+        "server": "2026-11-24T17:59"
+      },
+      "post_id": "47284168"
+    },
+    {
+      "id": "polyphonic-season-season-opening-announcement",
+      "kind": "event",
+      "title": "\"Polyphonic Season\" Season Opening Announcement",
+      "start": {
+        "utc": 1793743200
+      },
+      "end": {
+        "server": "2026-11-05T09:59"
+      },
+      "post_id": "47298708"
+    },
+    {
+      "id": "repertoire-of-myriad-melodies-update-encounter-interlude-of-the-long-journey",
+      "kind": "event",
+      "title": "Repertoire of Myriad Melodies Update - Encounter: Interlude of the Long Journey",
+      "start": {
+        "utc": 1793743200
+      },
+      "end": {
+        "server": "2026-12-15T14:59"
+      },
+      "post_id": "47284165"
+    },
+    {
+      "id": "where-kristall-roots-run-deep-complete-the-exploration-missions-within-the-specified-duration-to-obtain-an-additional-reward-of-primogems-400",
+      "kind": "event",
+      "title": "Where Kristall Roots Run Deep: Complete the Exploration Missions Within the Specified Duration to Obtain an Additional Reward of Primogems ×400",
+      "start": {
+        "utc": 1793743200
+      },
+      "end": {
+        "server": "2027-01-26T14:59"
+      },
+      "post_id": "47284163"
+    },
+    {
+      "id": "wonderland-treasures-frosty-court-new-manekin-cosmetics-now-available",
+      "kind": "event",
+      "title": "\"Wonderland Treasures: Frosty Court\" – New Manekin Cosmetics Now Available",
+      "start": {
+        "utc": 1793743200
+      },
+      "end": {
+        "server": "2026-12-15T14:59"
+      },
+      "post_id": "47297954"
+    },
+    {
+      "id": "wonderland-treasures-polyphonic-harmony-new-manekin-cosmetics-now-available",
+      "kind": "event",
+      "title": "\"Wonderland Treasures: Polyphonic Harmony\": New Manekin Cosmetics Now Available",
+      "start": {
+        "utc": 1793743200
+      },
+      "end": {
+        "server": "2026-12-15T14:59"
+      },
+      "post_id": "47297661"
+    },
+    {
+      "id": "polyphonic-season-season-opening-announcement",
+      "kind": "event",
+      "title": "\"Polyphonic Season\" Season Opening Announcement",
+      "start": {
+        "server": "2026-11-05T10:00"
+      },
+      "end": {
+        "server": "2026-12-15T03:59"
+      },
+      "post_id": "47298708"
+    },
+    {
+      "id": "stygian-onslaught-event-disturbance-affected-ley-line-challenges",
+      "kind": "event",
+      "title": "Stygian Onslaught Event: Disturbance-affected Ley Line challenges",
+      "start": {
+        "server": "2026-11-11T10:00"
+      },
+      "end": {
+        "server": "2026-12-15T03:59"
+      },
+      "post_id": "47375132"
+    },
+    {
+      "id": "stygian-onslaught-event-disturbance-affected-ley-line-challenges",
+      "kind": "event",
+      "title": "Stygian Onslaught Event: Disturbance-affected Ley Line challenges",
+      "start": {
+        "server": "2026-11-11T10:00"
+      },
+      "end": {
+        "server": "2026-11-21T03:59"
+      },
+      "post_id": "47375132"
+    },
+    {
+      "id": "stress-block-smashing-project-event-digging-challenge",
+      "kind": "event",
+      "title": "\"Stress Block Smashing Project\" Event: Digging Challenge",
+      "start": {
+        "server": "2026-11-20T10:00"
+      },
+      "end": {
+        "server": "2026-11-30T03:59"
+      },
+      "post_id": "47482557"
+    },
+    {
+      "id": "genius-invokation-tcg-heated-battle-mode-sprinting-stratagems",
+      "kind": "event",
+      "title": "\"Genius Invokation TCG\" Heated Battle Mode: Sprinting Stratagems",
+      "start": {
+        "server": "2026-11-21T10:00"
+      },
+      "end": {
+        "server": "2026-12-07T03:59"
+      },
+      "post_id": "47493297"
+    },
+    {
+      "id": "epitome-invocation",
+      "kind": "banner",
+      "title": "Epitome Invocation",
+      "start": {
+        "server": "2026-11-24T18:00"
+      },
+      "end": {
+        "server": "2026-12-15T14:59"
+      },
+      "post_id": "47494924"
+    },
+    {
+      "id": "harmonious-abundance",
+      "kind": "banner",
+      "title": "Harmonious Abundance",
+      "start": {
+        "server": "2026-11-24T18:00"
+      },
+      "end": {
+        "server": "2026-12-15T14:59"
+      },
+      "post_id": "47494924"
+    },
+    {
+      "id": "names-forged-beneath-blazing-skies",
+      "kind": "banner",
+      "title": "Names Forged Beneath Blazing Skies",
+      "start": {
+        "server": "2026-11-24T18:00"
+      },
+      "end": {
+        "server": "2026-12-15T14:59"
+      },
+      "post_id": "47494924"
+    },
+    {
+      "id": "ya-hoho-compendium",
+      "kind": "banner",
+      "title": "Ya-hoho! Compendium",
+      "start": {
+        "server": "2026-11-24T18:00"
+      },
+      "end": {
+        "server": "2026-12-15T14:59"
+      },
+      "post_id": "47494924"
+    },
+    {
+      "id": "frames-of-fierce-splendor-event-photography-challenge",
+      "kind": "event",
+      "title": "\"Frames of Fierce Splendor\" Event: Photography Challenge",
+      "start": {
+        "server": "2026-11-27T10:00"
+      },
+      "end": {
+        "server": "2026-12-07T03:59"
+      },
+      "post_id": "47558481"
+    },
+    {
+      "id": "participate-in-starlight-voyage-spontaneous-composition-to-obtain-prismatic-crystals-the-token-for-the-colorful-surprise-box",
+      "kind": "event",
+      "title": "Participate in \"Starlight Voyage: Spontaneous Composition\" to Obtain Prismatic Crystals, the Token for the Colorful Surprise Box",
+      "start": {
+        "server": "2026-11-30T10:00"
+      },
+      "end": {
+        "server": "2026-12-14T03:59"
+      },
+      "post_id": "47597059"
+    },
+    {
+      "id": "participate-in-starlight-voyage-spontaneous-composition-to-obtain-prismatic-crystals-the-token-for-the-colorful-surprise-box",
+      "kind": "event",
+      "title": "Participate in \"Starlight Voyage: Spontaneous Composition\" to Obtain Prismatic Crystals, the Token for the Colorful Surprise Box",
+      "start": {
+        "server": "2026-11-30T10:00"
+      },
+      "end": {
+        "server": "2026-12-10T04:00"
+      },
+      "post_id": "47597059"
+    }
+  ],
+  "updated_at": "2026-12-01T23:23:10+00:00"
+}
