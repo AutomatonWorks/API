@@ -43,6 +43,16 @@ Each item has `id`, `title`, `start`, `end` and `post_id` (the HoYoLAB post it c
 
 `new_stages` lists the farmable stages the current version's notes add, ZZZ only for now (`[]` otherwise). Each has `type` (`notorious_hunt`, `expert_challenge` or `area_patrol`), `name` as the notes write it (not always the in-game name) and `text`, the line it came from.
 
+## Burnout
+
+`burnout` lists the Expert Challenges with Burnout Mode in each banner phase, ZZZ only (`[]` otherwise). Those are the stages that drop the Higher Dimensional Data the limited S-Rank agents on the Exclusive Channel use. Each item has:
+
+- `stage`: the Expert Challenge's number, the one in its drop's icon name (`ExSmallBoss017` is `17`).
+- `agents`: the game ids of the limited agents whose drop it is.
+- `start` and `end`: the phase, in the same forms as everything else. A phase ends where the next one starts.
+
+The phases come from [ennead](https://api.ennead.cc/mihoyo/zenless/calendar) and the drops from [nanoka](https://zzz.nanoka.cc/), since the patch notes only announce one phase at a time and never say who uses what. A phase shows up here once ennead lists it.
+
 ## Bounties
 
 Items in `bounties` keep a stable `id` across patches, and `multiplier` says how much the drops are boosted:
