@@ -1,9 +1,9 @@
 {
   "_comment_": "Do not edit by hand.",
-  "schema": 1,
+  "schema": 2,
   "game": "hsr",
   "version": "4.7",
-  "revision": 2,
+  "revision": 3,
   "name": "Now, Lay Laughter to All Stars",
   "patch": {
     "start": 1794348000,
@@ -18,32 +18,7 @@
   "upcoming": null,
   "events": [
     {
-      "id": "aptitude-showcase-character-trial-event",
-      "kind": "banner",
-      "title": "\"Aptitude Showcase\" Character Trial Event",
-      "start": {
-        "utc": 1794348000
-      },
-      "end": {
-        "server": "2026-12-22T15:00"
-      },
-      "post_id": "47618004"
-    },
-    {
-      "id": "aptitude-showcase-character-trial-event",
-      "kind": "banner",
-      "title": "\"Aptitude Showcase\" Character Trial Event",
-      "start": {
-        "utc": 1794348000
-      },
-      "end": {
-        "server": "2026-12-02T11:59"
-      },
-      "post_id": "47385253"
-    },
-    {
       "id": "come-with-me-take-the-journey",
-      "kind": "event",
       "title": "Come With Me, Take the Journey",
       "start": {
         "utc": 1794348000
@@ -54,20 +29,7 @@
       "post_id": "47396790"
     },
     {
-      "id": "contract-shop-update",
-      "kind": "store",
-      "title": "Contract Shop Update",
-      "start": {
-        "utc": 1794348000
-      },
-      "end": {
-        "utc": 1797969540
-      },
-      "post_id": "47252649"
-    },
-    {
       "id": "cosmic-aesthetics-phantasia-showstage",
-      "kind": "event",
       "title": "Cosmic Aesthetics: Phantasia Showstage",
       "start": {
         "utc": 1794348000
@@ -78,44 +40,7 @@
       "post_id": "47394097"
     },
     {
-      "id": "event-warp-phase-i",
-      "kind": "banner",
-      "title": "Event Warp: Phase I",
-      "start": {
-        "utc": 1794348000
-      },
-      "end": {
-        "server": "2026-12-22T15:00"
-      },
-      "post_id": "47385253"
-    },
-    {
-      "id": "event-warp-phase-i",
-      "kind": "banner",
-      "title": "Event Warp: Phase I",
-      "start": {
-        "utc": 1794348000
-      },
-      "end": {
-        "server": "2026-12-02T11:59"
-      },
-      "post_id": "47385253"
-    },
-    {
-      "id": "event-warp-phase-ii",
-      "kind": "banner",
-      "title": "Event Warp: Phase II",
-      "start": {
-        "utc": 1794348000
-      },
-      "end": {
-        "server": "2026-12-22T15:00"
-      },
-      "post_id": "47618004"
-    },
-    {
       "id": "grab-your-opening-gifts",
-      "kind": "event",
       "title": "Grab Your Opening Gifts",
       "start": {
         "utc": 1794348000
@@ -127,7 +52,6 @@
     },
     {
       "id": "interastral-peace-gala-road-to-fame",
-      "kind": "event",
       "title": "Interastral Peace Gala: Road to Fame",
       "start": {
         "utc": 1794348000
@@ -138,44 +62,7 @@
       "post_id": "47394097"
     },
     {
-      "id": "limited-time-pack-special-pass-exclusive-giftbox",
-      "kind": "store",
-      "title": "Limited-Time Pack \"Special Pass Exclusive Giftbox\"",
-      "start": {
-        "utc": 1794348000
-      },
-      "end": {
-        "utc": 1797969540
-      },
-      "post_id": "47252649"
-    },
-    {
-      "id": "limited-time-pack-special-ticket",
-      "kind": "store",
-      "title": "Limited-Time Pack \"Special Ticket\"",
-      "start": {
-        "utc": 1794348000
-      },
-      "end": {
-        "utc": 1797969540
-      },
-      "post_id": "47252649"
-    },
-    {
-      "id": "limited-time-pack-trailblaze-assistance",
-      "kind": "store",
-      "title": "Limited-Time Pack \"Trailblaze Assistance\"",
-      "start": {
-        "utc": 1794348000
-      },
-      "end": {
-        "utc": 1797969540
-      },
-      "post_id": "47252649"
-    },
-    {
       "id": "myriad-symphony",
-      "kind": "event",
       "title": "Myriad Symphony",
       "start": {
         "utc": 1794348000
@@ -186,32 +73,7 @@
       "post_id": "47394097"
     },
     {
-      "id": "nameless-honor",
-      "kind": "battlepass",
-      "title": "Nameless Honor",
-      "start": {
-        "utc": 1794348000
-      },
-      "end": {
-        "server": "2026-12-21T03:59"
-      },
-      "post_id": "47351677"
-    },
-    {
-      "id": "phantasia-showstage-outfit-draw",
-      "kind": "store",
-      "title": "\"Phantasia Showstage\" Outfit Draw",
-      "start": {
-        "utc": 1794348000
-      },
-      "end": {
-        "utc": 1797969540
-      },
-      "post_id": "47252509"
-    },
-    {
       "id": "relic-recon",
-      "kind": "event",
       "title": "Relic Recon",
       "start": {
         "utc": 1794348000
@@ -223,7 +85,6 @@
     },
     {
       "id": "the-fluffy-movie-overheated",
-      "kind": "event",
       "title": "The Fluffy Movie: Overheated",
       "start": {
         "utc": 1794348000
@@ -235,7 +96,6 @@
     },
     {
       "id": "astral-express-strategy-guide",
-      "kind": "event",
       "title": "Astral Express Strategy Guide",
       "start": {
         "utc": 1794376800
@@ -247,7 +107,6 @@
     },
     {
       "id": "apocalyptic-shadow-navigator-s-netherveil",
-      "kind": "event",
       "title": "Apocalyptic Shadow: Navigator's Netherveil",
       "start": {
         "server": "2026-11-16T04:00"
@@ -258,21 +117,7 @@
       "post_id": "47394097"
     },
     {
-      "id": "PlanarFissure",
-      "kind": "bounty",
-      "title": "Planar Fissure",
-      "multiplier": 2,
-      "start": {
-        "server": "2026-11-23T04:00"
-      },
-      "end": {
-        "server": "2026-12-07T03:59"
-      },
-      "post_id": "47526861"
-    },
-    {
       "id": "pure-fiction-fiction-made-truth",
-      "kind": "event",
       "title": "Pure Fiction: Fiction Made Truth",
       "start": {
         "server": "2026-11-30T04:00"
@@ -283,8 +128,75 @@
       "post_id": "47394097"
     },
     {
+      "id": "memory-of-chaos-echo-of-darkness",
+      "title": "Memory of Chaos: Echo of Darkness",
+      "start": {
+        "server": "2026-12-14T04:00"
+      },
+      "end": {
+        "server": "2027-01-25T03:59"
+      },
+      "post_id": "47394097"
+    }
+  ],
+  "banners": [
+    {
       "id": "aptitude-showcase-character-trial-event",
-      "kind": "banner",
+      "title": "\"Aptitude Showcase\" Character Trial Event",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "server": "2026-12-22T15:00"
+      },
+      "post_id": "47618004"
+    },
+    {
+      "id": "aptitude-showcase-character-trial-event",
+      "title": "\"Aptitude Showcase\" Character Trial Event",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "server": "2026-12-02T11:59"
+      },
+      "post_id": "47385253"
+    },
+    {
+      "id": "event-warp-phase-i",
+      "title": "Event Warp: Phase I",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "server": "2026-12-22T15:00"
+      },
+      "post_id": "47385253"
+    },
+    {
+      "id": "event-warp-phase-i",
+      "title": "Event Warp: Phase I",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "server": "2026-12-02T11:59"
+      },
+      "post_id": "47385253"
+    },
+    {
+      "id": "event-warp-phase-ii",
+      "title": "Event Warp: Phase II",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "server": "2026-12-22T15:00"
+      },
+      "post_id": "47618004"
+    },
+    {
+      "id": "aptitude-showcase-character-trial-event",
       "title": "\"Aptitude Showcase\" Character Trial Event",
       "start": {
         "server": "2026-12-02T12:00"
@@ -296,7 +208,6 @@
     },
     {
       "id": "event-warp-phase-ii",
-      "kind": "banner",
       "title": "Event Warp: Phase II",
       "start": {
         "server": "2026-12-02T12:00"
@@ -305,19 +216,91 @@
         "server": "2026-12-22T15:00"
       },
       "post_id": "47618004"
-    },
-    {
-      "id": "memory-of-chaos-echo-of-darkness",
-      "kind": "event",
-      "title": "Memory of Chaos: Echo of Darkness",
-      "start": {
-        "server": "2026-12-14T04:00"
-      },
-      "end": {
-        "server": "2027-01-25T03:59"
-      },
-      "post_id": "47394097"
     }
   ],
-  "updated_at": "2026-12-02T00:05:27+00:00"
+  "store": [
+    {
+      "id": "contract-shop-update",
+      "title": "Contract Shop Update",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "utc": 1797969540
+      },
+      "post_id": "47252649"
+    },
+    {
+      "id": "limited-time-pack-special-pass-exclusive-giftbox",
+      "title": "Limited-Time Pack \"Special Pass Exclusive Giftbox\"",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "utc": 1797969540
+      },
+      "post_id": "47252649"
+    },
+    {
+      "id": "limited-time-pack-special-ticket",
+      "title": "Limited-Time Pack \"Special Ticket\"",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "utc": 1797969540
+      },
+      "post_id": "47252649"
+    },
+    {
+      "id": "limited-time-pack-trailblaze-assistance",
+      "title": "Limited-Time Pack \"Trailblaze Assistance\"",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "utc": 1797969540
+      },
+      "post_id": "47252649"
+    },
+    {
+      "id": "phantasia-showstage-outfit-draw",
+      "title": "\"Phantasia Showstage\" Outfit Draw",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "utc": 1797969540
+      },
+      "post_id": "47252509"
+    }
+  ],
+  "bounties": [
+    {
+      "id": "PlanarFissure",
+      "title": "Planar Fissure",
+      "multiplier": 2,
+      "start": {
+        "server": "2026-11-23T04:00"
+      },
+      "end": {
+        "server": "2026-12-07T03:59"
+      },
+      "post_id": "47526861"
+    }
+  ],
+  "battlepasses": [
+    {
+      "id": "nameless-honor",
+      "title": "Nameless Honor",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "server": "2026-12-21T03:59"
+      },
+      "post_id": "47351677"
+    }
+  ],
+  "updated_at": "2026-12-02T00:13:52+00:00"
 }

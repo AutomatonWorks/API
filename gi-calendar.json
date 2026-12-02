@@ -1,9 +1,9 @@
 {
   "_comment_": "Do not edit by hand.",
-  "schema": 1,
+  "schema": 2,
   "game": "gi",
   "version": "7.2",
-  "revision": 2,
+  "revision": 3,
   "name": "Hour of Ruin",
   "patch": {
     "start": 1793743200,
@@ -19,7 +19,6 @@
   "events": [
     {
       "id": "archon-quest-hour-of-ruin",
-      "kind": "event",
       "title": "Archon Quest \"Hour of Ruin\"",
       "start": {
         "utc": 1793743200
@@ -30,20 +29,7 @@
       "post_id": "47284167"
     },
     {
-      "id": "chanson-of-many-waters",
-      "kind": "banner",
-      "title": "Chanson of Many Waters",
-      "start": {
-        "utc": 1793743200
-      },
-      "end": {
-        "server": "2026-11-24T17:59"
-      },
-      "post_id": "47284168"
-    },
-    {
       "id": "chronicle-of-polyphony",
-      "kind": "event",
       "title": "Chronicle of Polyphony",
       "start": {
         "utc": 1793743200
@@ -54,32 +40,7 @@
       "post_id": "47297661"
     },
     {
-      "id": "epitome-invocation",
-      "kind": "banner",
-      "title": "Epitome Invocation",
-      "start": {
-        "utc": 1793743200
-      },
-      "end": {
-        "server": "2026-11-24T17:59"
-      },
-      "post_id": "47284168"
-    },
-    {
-      "id": "myriad-patterns-unfold",
-      "kind": "banner",
-      "title": "Myriad Patterns Unfold",
-      "start": {
-        "utc": 1793743200
-      },
-      "end": {
-        "server": "2026-11-24T17:59"
-      },
-      "post_id": "47284168"
-    },
-    {
       "id": "polyphonic-season",
-      "kind": "event",
       "title": "Polyphonic Season",
       "start": {
         "utc": 1793743200
@@ -91,7 +52,6 @@
     },
     {
       "id": "repertoire-of-myriad-melodies-update-encounter-interlude-of-the-long-journey",
-      "kind": "event",
       "title": "Repertoire of Myriad Melodies Update - Encounter: Interlude of the Long Journey",
       "start": {
         "utc": 1793743200
@@ -103,7 +63,6 @@
     },
     {
       "id": "where-kristall-roots-run-deep",
-      "kind": "event",
       "title": "Where Kristall Roots Run Deep",
       "start": {
         "utc": 1793743200
@@ -115,7 +74,6 @@
     },
     {
       "id": "wonderland-treasures-frosty-court",
-      "kind": "event",
       "title": "Wonderland Treasures: Frosty Court",
       "start": {
         "utc": 1793743200
@@ -127,7 +85,6 @@
     },
     {
       "id": "wonderland-treasures-polyphonic-harmony",
-      "kind": "event",
       "title": "Wonderland Treasures: Polyphonic Harmony",
       "start": {
         "utc": 1793743200
@@ -139,7 +96,6 @@
     },
     {
       "id": "polyphonic-season",
-      "kind": "event",
       "title": "Polyphonic Season",
       "start": {
         "server": "2026-11-05T10:00"
@@ -151,7 +107,6 @@
     },
     {
       "id": "stygian-onslaught",
-      "kind": "event",
       "title": "Stygian Onslaught",
       "start": {
         "server": "2026-11-11T10:00"
@@ -163,7 +118,6 @@
     },
     {
       "id": "stygian-onslaught",
-      "kind": "event",
       "title": "Stygian Onslaught",
       "start": {
         "server": "2026-11-11T10:00"
@@ -175,7 +129,6 @@
     },
     {
       "id": "stress-block-smashing-project",
-      "kind": "event",
       "title": "Stress Block Smashing Project",
       "start": {
         "server": "2026-11-20T10:00"
@@ -187,7 +140,6 @@
     },
     {
       "id": "genius-invokation-tcg-heated-battle-mode-sprinting-stratagems",
-      "kind": "event",
       "title": "\"Genius Invokation TCG\" Heated Battle Mode: Sprinting Stratagems",
       "start": {
         "server": "2026-11-21T10:00"
@@ -198,56 +150,7 @@
       "post_id": "47493297"
     },
     {
-      "id": "epitome-invocation",
-      "kind": "banner",
-      "title": "Epitome Invocation",
-      "start": {
-        "server": "2026-11-24T18:00"
-      },
-      "end": {
-        "server": "2026-12-15T14:59"
-      },
-      "post_id": "47494924"
-    },
-    {
-      "id": "harmonious-abundance",
-      "kind": "banner",
-      "title": "Harmonious Abundance",
-      "start": {
-        "server": "2026-11-24T18:00"
-      },
-      "end": {
-        "server": "2026-12-15T14:59"
-      },
-      "post_id": "47494924"
-    },
-    {
-      "id": "names-forged-beneath-blazing-skies",
-      "kind": "banner",
-      "title": "Names Forged Beneath Blazing Skies",
-      "start": {
-        "server": "2026-11-24T18:00"
-      },
-      "end": {
-        "server": "2026-12-15T14:59"
-      },
-      "post_id": "47494924"
-    },
-    {
-      "id": "ya-hoho-compendium",
-      "kind": "banner",
-      "title": "Ya-hoho! Compendium",
-      "start": {
-        "server": "2026-11-24T18:00"
-      },
-      "end": {
-        "server": "2026-12-15T14:59"
-      },
-      "post_id": "47494924"
-    },
-    {
       "id": "frames-of-fierce-splendor",
-      "kind": "event",
       "title": "Frames of Fierce Splendor",
       "start": {
         "server": "2026-11-27T10:00"
@@ -259,7 +162,6 @@
     },
     {
       "id": "starlight-voyage-spontaneous-composition",
-      "kind": "event",
       "title": "Starlight Voyage: Spontaneous Composition",
       "start": {
         "server": "2026-11-30T10:00"
@@ -271,7 +173,6 @@
     },
     {
       "id": "starlight-voyage-spontaneous-composition",
-      "kind": "event",
       "title": "Starlight Voyage: Spontaneous Composition",
       "start": {
         "server": "2026-11-30T10:00"
@@ -282,5 +183,87 @@
       "post_id": "47597059"
     }
   ],
-  "updated_at": "2026-12-02T00:04:57+00:00"
+  "banners": [
+    {
+      "id": "chanson-of-many-waters",
+      "title": "Chanson of Many Waters",
+      "start": {
+        "utc": 1793743200
+      },
+      "end": {
+        "server": "2026-11-24T17:59"
+      },
+      "post_id": "47284168"
+    },
+    {
+      "id": "epitome-invocation",
+      "title": "Epitome Invocation",
+      "start": {
+        "utc": 1793743200
+      },
+      "end": {
+        "server": "2026-11-24T17:59"
+      },
+      "post_id": "47284168"
+    },
+    {
+      "id": "myriad-patterns-unfold",
+      "title": "Myriad Patterns Unfold",
+      "start": {
+        "utc": 1793743200
+      },
+      "end": {
+        "server": "2026-11-24T17:59"
+      },
+      "post_id": "47284168"
+    },
+    {
+      "id": "epitome-invocation",
+      "title": "Epitome Invocation",
+      "start": {
+        "server": "2026-11-24T18:00"
+      },
+      "end": {
+        "server": "2026-12-15T14:59"
+      },
+      "post_id": "47494924"
+    },
+    {
+      "id": "harmonious-abundance",
+      "title": "Harmonious Abundance",
+      "start": {
+        "server": "2026-11-24T18:00"
+      },
+      "end": {
+        "server": "2026-12-15T14:59"
+      },
+      "post_id": "47494924"
+    },
+    {
+      "id": "names-forged-beneath-blazing-skies",
+      "title": "Names Forged Beneath Blazing Skies",
+      "start": {
+        "server": "2026-11-24T18:00"
+      },
+      "end": {
+        "server": "2026-12-15T14:59"
+      },
+      "post_id": "47494924"
+    },
+    {
+      "id": "ya-hoho-compendium",
+      "title": "Ya-hoho! Compendium",
+      "start": {
+        "server": "2026-11-24T18:00"
+      },
+      "end": {
+        "server": "2026-12-15T14:59"
+      },
+      "post_id": "47494924"
+    }
+  ],
+  "store": [],
+  "bounties": [],
+  "battlepasses": [],
+  "updated_at": "2026-12-02T00:13:21+00:00"
 }

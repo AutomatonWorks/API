@@ -1,9 +1,9 @@
 {
   "_comment_": "Do not edit by hand.",
-  "schema": 1,
+  "schema": 2,
   "game": "zzz",
   "version": "3.4",
-  "revision": 2,
+  "revision": 3,
   "name": "The Finality of the Day",
   "patch": {
     "start": 1796162400,
@@ -19,7 +19,6 @@
   "events": [
     {
       "id": "all-new-program",
-      "kind": "event",
       "title": "All-New Program",
       "start": {
         "utc": 1796162400
@@ -30,32 +29,7 @@
       "post_id": "47627486"
     },
     {
-      "id": "dawn-seeker-s-ticket",
-      "kind": "store",
-      "title": "Dawn Seeker's Ticket",
-      "start": {
-        "utc": 1796162400
-      },
-      "end": {
-        "utc": 1799791140
-      },
-      "post_id": "47610158"
-    },
-    {
-      "id": "drive-tuning-supply",
-      "kind": "store",
-      "title": "Drive Tuning Supply",
-      "start": {
-        "utc": 1796162400
-      },
-      "end": {
-        "utc": 1799791140
-      },
-      "post_id": "47610158"
-    },
-    {
       "id": "enigma-of-the-labyrinth-auction-tycoon",
-      "kind": "event",
       "title": "Enigma of the Labyrinth: Auction Tycoon",
       "start": {
         "utc": 1796162400
@@ -66,20 +40,7 @@
       "post_id": "47627486"
     },
     {
-      "id": "ether-battery-supply",
-      "kind": "store",
-      "title": "Ether Battery Supply",
-      "start": {
-        "utc": 1796162400
-      },
-      "end": {
-        "utc": 1799791140
-      },
-      "post_id": "47610158"
-    },
-    {
       "id": "filmgoer-thank-you-gift",
-      "kind": "event",
       "title": "Filmgoer Thank-You Gift",
       "start": {
         "utc": 1796162400
@@ -90,32 +51,7 @@
       "post_id": "47627486"
     },
     {
-      "id": "grand-vista-invitation-limited-gift",
-      "kind": "store",
-      "title": "Grand Vista Invitation Limited Gift",
-      "start": {
-        "utc": 1796162400
-      },
-      "end": {
-        "utc": 1799791140
-      },
-      "post_id": "47610158"
-    },
-    {
-      "id": "limited-time-channels",
-      "kind": "banner",
-      "title": "Limited-Time Channels",
-      "start": {
-        "utc": 1796162400
-      },
-      "end": {
-        "server": "2027-01-12T14:59"
-      },
-      "post_id": "47607045"
-    },
-    {
       "id": "lost-in-a-theatrical-dream",
-      "kind": "event",
       "title": "Lost in a Theatrical Dream",
       "start": {
         "utc": 1796162400
@@ -126,20 +62,7 @@
       "post_id": "47627486"
     },
     {
-      "id": "new-eridu-city-fund",
-      "kind": "battlepass",
-      "title": "New Eridu City Fund",
-      "start": {
-        "utc": 1796162400
-      },
-      "end": {
-        "server": "2027-01-11T03:59"
-      },
-      "post_id": "47619957"
-    },
-    {
       "id": "opening-act-enter-the-knight",
-      "kind": "event",
       "title": "Opening Act: Enter the Knight",
       "start": {
         "utc": 1796162400
@@ -151,7 +74,6 @@
     },
     {
       "id": "potential-hypothesis-thundering-feather",
-      "kind": "event",
       "title": "Potential Hypothesis: Thundering Feather",
       "start": {
         "utc": 1796162400
@@ -162,20 +84,7 @@
       "post_id": "47627486"
     },
     {
-      "id": "prepaid-power-card-supply",
-      "kind": "store",
-      "title": "Prepaid Power Card Supply",
-      "start": {
-        "utc": 1796162400
-      },
-      "end": {
-        "utc": 1799791140
-      },
-      "post_id": "47610158"
-    },
-    {
       "id": "return-to-ridu-dreams-reborn",
-      "kind": "event",
       "title": "Return to Ridu: Dreams Reborn",
       "start": {
         "utc": 1796162400
@@ -186,20 +95,7 @@
       "post_id": "47627486"
     },
     {
-      "id": "robin-cosmic-beat",
-      "kind": "store",
-      "title": "Robin: Cosmic Beat",
-      "start": {
-        "utc": 1796162400
-      },
-      "end": {
-        "utc": 1799791140
-      },
-      "post_id": "47627486"
-    },
-    {
       "id": "special-visitor",
-      "kind": "event",
       "title": "Special Visitor",
       "start": {
         "utc": 1796162400
@@ -210,56 +106,7 @@
       "post_id": "47627486"
     },
     {
-      "id": "starlit-stroll-limited-gift",
-      "kind": "store",
-      "title": "Starlit Stroll Limited Gift",
-      "start": {
-        "utc": 1796162400
-      },
-      "end": {
-        "utc": 1799791140
-      },
-      "post_id": "47610158"
-    },
-    {
-      "id": "starlit-stroll-special-supply",
-      "kind": "store",
-      "title": "Starlit Stroll Special Supply",
-      "start": {
-        "utc": 1796162400
-      },
-      "end": {
-        "utc": 1799791140
-      },
-      "post_id": "47610158"
-    },
-    {
-      "id": "sunbringer-moonlit-promenade",
-      "kind": "store",
-      "title": "Sunbringer: Moonlit Promenade",
-      "start": {
-        "utc": 1796162400
-      },
-      "end": {
-        "utc": 1799791140
-      },
-      "post_id": "47627486"
-    },
-    {
-      "id": "the-final-callback-audition-stage",
-      "kind": "banner",
-      "title": "The Final Callback - Audition Stage",
-      "start": {
-        "utc": 1796162400
-      },
-      "end": {
-        "server": "2027-01-12T14:59"
-      },
-      "post_id": "47607045"
-    },
-    {
       "id": "speak-your-mind-tea-party",
-      "kind": "event",
       "title": "Speak Your Mind Tea Party!",
       "start": {
         "server": "2026-12-09T10:00"
@@ -270,21 +117,7 @@
       "post_id": "47627486"
     },
     {
-      "id": "AdvancedBounty",
-      "kind": "bounty",
-      "title": "Advanced Bounty: Area Patrol",
-      "multiplier": 2,
-      "start": {
-        "server": "2026-12-14T04:00"
-      },
-      "end": {
-        "server": "2026-12-19T03:59"
-      },
-      "post_id": "47627486"
-    },
-    {
       "id": "unbelievable-heart",
-      "kind": "event",
       "title": "Unbelievable Heart!",
       "start": {
         "server": "2026-12-16T10:00"
@@ -296,7 +129,6 @@
     },
     {
       "id": "en-nah-into-your-lap",
-      "kind": "event",
       "title": "\"En-Nah\" Into Your Lap",
       "start": {
         "server": "2026-12-23T10:00"
@@ -308,7 +140,6 @@
     },
     {
       "id": "operation-maximum-decibels",
-      "kind": "event",
       "title": "Operation Maximum Decibels",
       "start": {
         "server": "2026-12-23T10:00"
@@ -320,7 +151,6 @@
     },
     {
       "id": "starbound-rendezvous",
-      "kind": "event",
       "title": "Starbound Rendezvous",
       "start": {
         "server": "2026-12-23T10:00"
@@ -332,7 +162,6 @@
     },
     {
       "id": "snap-tracking-hot-topics",
-      "kind": "event",
       "title": "Snap! Tracking Hot Topics!",
       "start": {
         "server": "2027-01-01T10:00"
@@ -344,7 +173,6 @@
     },
     {
       "id": "surprises-are-on-the-way",
-      "kind": "event",
       "title": "Surprises Are on the Way",
       "start": {
         "server": "2027-01-01T10:00"
@@ -353,10 +181,148 @@
         "server": "2027-01-12T03:59"
       },
       "post_id": "47627486"
+    }
+  ],
+  "banners": [
+    {
+      "id": "limited-time-channels",
+      "title": "Limited-Time Channels",
+      "start": {
+        "utc": 1796162400
+      },
+      "end": {
+        "server": "2027-01-12T14:59"
+      },
+      "post_id": "47607045"
+    },
+    {
+      "id": "the-final-callback-audition-stage",
+      "title": "The Final Callback - Audition Stage",
+      "start": {
+        "utc": 1796162400
+      },
+      "end": {
+        "server": "2027-01-12T14:59"
+      },
+      "post_id": "47607045"
+    }
+  ],
+  "store": [
+    {
+      "id": "dawn-seeker-s-ticket",
+      "title": "Dawn Seeker's Ticket",
+      "start": {
+        "utc": 1796162400
+      },
+      "end": {
+        "utc": 1799791140
+      },
+      "post_id": "47610158"
+    },
+    {
+      "id": "drive-tuning-supply",
+      "title": "Drive Tuning Supply",
+      "start": {
+        "utc": 1796162400
+      },
+      "end": {
+        "utc": 1799791140
+      },
+      "post_id": "47610158"
+    },
+    {
+      "id": "ether-battery-supply",
+      "title": "Ether Battery Supply",
+      "start": {
+        "utc": 1796162400
+      },
+      "end": {
+        "utc": 1799791140
+      },
+      "post_id": "47610158"
+    },
+    {
+      "id": "grand-vista-invitation-limited-gift",
+      "title": "Grand Vista Invitation Limited Gift",
+      "start": {
+        "utc": 1796162400
+      },
+      "end": {
+        "utc": 1799791140
+      },
+      "post_id": "47610158"
+    },
+    {
+      "id": "prepaid-power-card-supply",
+      "title": "Prepaid Power Card Supply",
+      "start": {
+        "utc": 1796162400
+      },
+      "end": {
+        "utc": 1799791140
+      },
+      "post_id": "47610158"
+    },
+    {
+      "id": "robin-cosmic-beat",
+      "title": "Robin: Cosmic Beat",
+      "start": {
+        "utc": 1796162400
+      },
+      "end": {
+        "utc": 1799791140
+      },
+      "post_id": "47627486"
+    },
+    {
+      "id": "starlit-stroll-limited-gift",
+      "title": "Starlit Stroll Limited Gift",
+      "start": {
+        "utc": 1796162400
+      },
+      "end": {
+        "utc": 1799791140
+      },
+      "post_id": "47610158"
+    },
+    {
+      "id": "starlit-stroll-special-supply",
+      "title": "Starlit Stroll Special Supply",
+      "start": {
+        "utc": 1796162400
+      },
+      "end": {
+        "utc": 1799791140
+      },
+      "post_id": "47610158"
+    },
+    {
+      "id": "sunbringer-moonlit-promenade",
+      "title": "Sunbringer: Moonlit Promenade",
+      "start": {
+        "utc": 1796162400
+      },
+      "end": {
+        "utc": 1799791140
+      },
+      "post_id": "47627486"
+    }
+  ],
+  "bounties": [
+    {
+      "id": "AdvancedBounty",
+      "title": "Advanced Bounty: Area Patrol",
+      "multiplier": 2,
+      "start": {
+        "server": "2026-12-14T04:00"
+      },
+      "end": {
+        "server": "2026-12-19T03:59"
+      },
+      "post_id": "47627486"
     },
     {
       "id": "DataBounty",
-      "kind": "bounty",
       "title": "Data Bounty: Combat Simulation",
       "multiplier": 2,
       "start": {
@@ -368,5 +334,18 @@
       "post_id": "47627486"
     }
   ],
-  "updated_at": "2026-12-02T00:04:24+00:00"
+  "battlepasses": [
+    {
+      "id": "new-eridu-city-fund",
+      "title": "New Eridu City Fund",
+      "start": {
+        "utc": 1796162400
+      },
+      "end": {
+        "server": "2027-01-11T03:59"
+      },
+      "post_id": "47619957"
+    }
+  ],
+  "updated_at": "2026-12-02T00:12:46+00:00"
 }
