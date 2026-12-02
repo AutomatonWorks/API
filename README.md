@@ -39,6 +39,10 @@ Everything with a start and an end is split by what it is, one list each. All fi
 
 Each item has `id`, `title`, `start`, `end` and `post_id` (the HoYoLAB post it came from).
 
+## New stages
+
+`new_stages` lists the farmable stages the current version's notes add, ZZZ only for now (`[]` otherwise). Each has `type` (`notorious_hunt`, `expert_challenge` or `area_patrol`), `name` as the notes write it (not always the in-game name) and `text`, the line it came from.
+
 ## Bounties
 
 Items in `bounties` keep a stable `id` across patches, and `multiplier` says how much the drops are boosted:
