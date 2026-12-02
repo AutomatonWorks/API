@@ -3,7 +3,7 @@
   "schema": 2,
   "game": "hsr",
   "version": "4.7",
-  "revision": 3,
+  "revision": 4,
   "name": "Now, Lay Laughter to All Stars",
   "patch": {
     "start": 1794348000,
@@ -289,7 +289,7 @@
       "post_id": "47526861"
     }
   ],
-  "battlepasses": [
+  "battlepass": [
     {
       "id": "nameless-honor",
       "title": "Nameless Honor",
@@ -302,5 +302,7 @@
       "post_id": "47351677"
     }
   ],
-  "updated_at": "2026-12-02T00:13:52+00:00"
+  "new_stages": [],
+  "burnout": [],
+  "updated_at": "2026-12-02T01:28:25+00:00"
 }

@@ -3,7 +3,7 @@
   "schema": 2,
   "game": "zzz",
   "version": "3.4",
-  "revision": 3,
+  "revision": 4,
   "name": "The Finality of the Day",
   "patch": {
     "start": 1796162400,
@@ -334,7 +334,7 @@
       "post_id": "47627486"
     }
   ],
-  "battlepasses": [
+  "battlepass": [
     {
       "id": "new-eridu-city-fund",
       "title": "New Eridu City Fund",
@@ -347,5 +347,50 @@
       "post_id": "47619957"
     }
   ],
-  "updated_at": "2026-12-02T00:12:46+00:00"
+  "new_stages": [
+    {
+      "type": "notorious_hunt",
+      "name": "Newborn Chain",
+      "text": "Adds the new challenge \"Newborn Chain\" to Notorious Hunt. Complete the challenge to obtain Doomsday Blade."
+    },
+    {
+      "type": "expert_challenge",
+      "name": "Rewritten - Truvia",
+      "text": "Adds the \"Rewritten - Truvia\" stage to Expert Challenge. Complete the challenge to obtain Higher Dimensional Data: Tattered Dreamveil."
+    },
+    {
+      "type": "area_patrol",
+      "name": "Attendant and Bodyguard",
+      "text": "Adds the \"Attendant and Bodyguard\" challenge to Area Patrol, where the new Drive Discs, Monument of the Star and Bloodwing Nocturne, can be obtained."
+    }
+  ],
+  "burnout": [
+    {
+      "stage": 17,
+      "agents": [
+        1601,
+        1661
+      ],
+      "start": {
+        "utc": 1796162400
+      },
+      "end": {
+        "server": "2027-01-01T12:00"
+      }
+    },
+    {
+      "stage": 11,
+      "agents": [
+        1401,
+        1651
+      ],
+      "start": {
+        "server": "2027-01-01T12:00"
+      },
+      "end": {
+        "server": "2027-01-12T15:00"
+      }
+    }
+  ],
+  "updated_at": "2026-12-02T01:27:17+00:00"
 }
