@@ -35,7 +35,7 @@ Everything with a start and an end is split by what it is, one list each. All fi
 | `banners` | Signal Searches, Warps, Wishes |
 | `store` | Outfits, bundles and other things on sale (for outfits, the dates are the discount window) |
 | `bounties` | Limited-time drop boosts, see below |
-| `battlepasses` | New Eridu City Fund, Nameless Honor, Battle Pass |
+| `battlepass` | New Eridu City Fund, Nameless Honor, Battle Pass |
 
 Each item has `id`, `title`, `start`, `end` and `post_id` (the HoYoLAB post it came from).
 
