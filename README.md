@@ -45,7 +45,7 @@ Each item has `id`, `title`, `start`, `end` and `post_id` (the HoYoLAB post it c
 
 ## Burnout
 
-`burnout` lists the Expert Challenges with Burnout Mode in each banner phase, ZZZ only (`[]` otherwise). Those are the stages that drop the Higher Dimensional Data the limited S-Rank agents on the Exclusive Channel use. Each item has:
+`burnout` lists the Expert Challenges with Burnout Mode in each banner phase. Only `zzz-calendar.json` has it. Those are the stages that drop the Higher Dimensional Data the limited S-Rank agents on the Exclusive Channel use. Each item has:
 
 - `stage`: the Expert Challenge's number, the one in its drop's icon name (`ExSmallBoss017` is `17`).
 - `agents`: the game ids of the limited agents whose drop it is.
