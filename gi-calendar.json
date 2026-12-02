@@ -3,7 +3,7 @@
   "schema": 2,
   "game": "gi",
   "version": "7.2",
-  "revision": 3,
+  "revision": 4,
   "name": "Hour of Ruin",
   "patch": {
     "start": 1793743200,
@@ -264,6 +264,8 @@
   ],
   "store": [],
   "bounties": [],
-  "battlepasses": [],
-  "updated_at": "2026-12-02T00:13:21+00:00"
+  "battlepass": [],
+  "new_stages": [],
+  "burnout": [],
+  "updated_at": "2026-12-02T01:27:54+00:00"
 }
