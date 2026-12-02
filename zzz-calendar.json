@@ -3,7 +3,7 @@
   "schema": 1,
   "game": "zzz",
   "version": "3.4",
-  "revision": 1,
+  "revision": 2,
   "name": "The Finality of the Day",
   "patch": {
     "start": 1796162400,
@@ -18,18 +18,6 @@
   "upcoming": null,
   "events": [
     {
-      "id": "3-dawn-seeker-s-ticket-now-available",
-      "kind": "store",
-      "title": "3. Dawn Seeker's Ticket Now Available",
-      "start": {
-        "utc": 1796162400
-      },
-      "end": {
-        "utc": 1799791140
-      },
-      "post_id": "47610158"
-    },
-    {
       "id": "all-new-program",
       "kind": "event",
       "title": "All-New Program",
@@ -40,6 +28,18 @@
         "server": "2027-01-12T03:59"
       },
       "post_id": "47627486"
+    },
+    {
+      "id": "dawn-seeker-s-ticket",
+      "kind": "store",
+      "title": "Dawn Seeker's Ticket",
+      "start": {
+        "utc": 1796162400
+      },
+      "end": {
+        "utc": 1799791140
+      },
+      "post_id": "47610158"
     },
     {
       "id": "drive-tuning-supply",
@@ -127,7 +127,7 @@
     },
     {
       "id": "new-eridu-city-fund",
-      "kind": "event",
+      "kind": "battlepass",
       "title": "New Eridu City Fund",
       "start": {
         "utc": 1796162400
@@ -187,7 +187,7 @@
     },
     {
       "id": "robin-cosmic-beat",
-      "kind": "event",
+      "kind": "store",
       "title": "Robin: Cosmic Beat",
       "start": {
         "utc": 1796162400
@@ -235,7 +235,7 @@
     },
     {
       "id": "sunbringer-moonlit-promenade",
-      "kind": "event",
+      "kind": "store",
       "title": "Sunbringer: Moonlit Promenade",
       "start": {
         "utc": 1796162400
@@ -368,5 +368,5 @@
       "post_id": "47627486"
     }
   ],
-  "updated_at": "2026-12-01T23:22:30+00:00"
+  "updated_at": "2026-12-02T00:04:24+00:00"
 }
