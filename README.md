@@ -14,6 +14,7 @@ All three use the same format. It usually just updates once per patch, unless th
 
 Compare `version` and `revision`:
 
+- `schema` is the file layout, currently `2`. Refuse a file with a schema you don't know.
 - `version` is the game version (`"3.3"`). Compare it numerically, part by part (`3.10` is newer than `3.9`).
 - `revision` starts at `1` for each version and goes up every time the content changes within that version (a fix, an event added late).
 
@@ -24,9 +25,23 @@ Compare `version` and `revision`:
 - `upcoming` is the next version once its pre-download notice is out, `null` until then.
 - Genshin never announces when a version ends, so its `patch.end` is a guess (start + 42 days) until `upcoming` shows up with the real date.
 
+## Timed items
+
+Everything with a start and an end is split by what it is, one list each. All five lists are always there, empty when there's nothing:
+
+| Key | What's in it |
+|---|---|
+| `events` | In-game events |
+| `banners` | Signal Searches, Warps, Wishes |
+| `store` | Outfits, bundles and other things on sale (for outfits, the dates are the discount window) |
+| `bounties` | Limited-time drop boosts, see below |
+| `battlepasses` | New Eridu City Fund, Nameless Honor, Battle Pass |
+
+Each item has `id`, `title`, `start`, `end` and `post_id` (the HoYoLAB post it came from).
+
 ## Bounties
 
-Events with `"kind": "bounty"` are limited-time drop boosts. They keep a stable `id` across patches, and `multiplier` says how much the drops are boosted:
+Items in `bounties` keep a stable `id` across patches, and `multiplier` says how much the drops are boosted:
 
 | Game | `id` |
 |---|---|
