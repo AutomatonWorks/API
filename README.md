@@ -51,8 +51,6 @@ Each item has `id`, `title`, `start`, `end` and `post_id` (the HoYoLAB post it c
 - `agents`: the game ids of the limited agents whose drop it is.
 - `start` and `end`: the phase, in the same forms as everything else. A phase ends where the next one starts.
 
-The phases come from [ennead](https://api.ennead.cc/mihoyo/zenless/calendar) and the drops from [nanoka](https://zzz.nanoka.cc/), since the patch notes only announce one phase at a time and never say who uses what. A phase shows up here once ennead lists it.
-
 ## Bounties
 
 Items in `bounties` keep a stable `id` across patches, and `multiplier` says how much the drops are boosted:
