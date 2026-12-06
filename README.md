@@ -40,7 +40,7 @@ Everything with a start and an end is split by what it is, one list each. All si
 
 Miliastra Wonderland's seasons, pass, Event Odes, Miliastra Shop and Starlight Voyage are left out.
 
-Each item has `id`, `title`, `start`, `end` and `post_id` (the HoYoLAB post it came from).
+Each item has `id`, `title`, `start`, `end` and `post_id` (the HoYoLAB post it came from). Events no post mentions come from HoYoLAB's in-game event calendar and have `post_id: null`.
 
 ## New stages
 
