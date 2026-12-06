@@ -3,7 +3,7 @@
   "schema": 2,
   "game": "gi",
   "version": "7.2",
-  "revision": 5,
+  "revision": 6,
   "name": "Hour of Ruin",
   "patch": {
     "start": 1793743200,
@@ -38,6 +38,17 @@
         "server": "2026-12-16T05:59"
       },
       "post_id": "47298205"
+    },
+    {
+      "id": "the-grand-defense-defy-the-unjust-judgment",
+      "title": "The Grand Defense: Defy the Unjust Judgment",
+      "start": {
+        "utc": 1793743200
+      },
+      "end": {
+        "utc": 1797372000
+      },
+      "post_id": "47284166"
     },
     {
       "id": "where-kristall-roots-run-deep",
@@ -82,17 +93,6 @@
         "server": "2026-11-30T03:59"
       },
       "post_id": "47482557"
-    },
-    {
-      "id": "genius-invokation-tcg-heated-battle-mode-sprinting-stratagems",
-      "title": "\"Genius Invokation TCG\" Heated Battle Mode: Sprinting Stratagems",
-      "start": {
-        "server": "2026-11-21T10:00"
-      },
-      "end": {
-        "server": "2026-12-07T03:59"
-      },
-      "post_id": "47493297"
     },
     {
       "id": "frames-of-fierce-splendor",
@@ -215,5 +215,5 @@
     }
   ],
   "new_stages": [],
-  "updated_at": "2026-12-06T18:03:08+00:00"
+  "updated_at": "2026-12-06T18:30:48+00:00"
 }
