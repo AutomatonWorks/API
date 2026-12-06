@@ -3,7 +3,7 @@
   "schema": 2,
   "game": "hsr",
   "version": "4.7",
-  "revision": 4,
+  "revision": 5,
   "name": "Now, Lay Laughter to All Stars",
   "patch": {
     "start": 1794348000,
@@ -302,7 +302,7 @@
       "post_id": "47351677"
     }
   ],
+  "quests": [],
   "new_stages": [],
-  "burnout": [],
-  "updated_at": "2026-12-02T01:28:25+00:00"
+  "updated_at": "2026-12-06T18:03:40+00:00"
 }

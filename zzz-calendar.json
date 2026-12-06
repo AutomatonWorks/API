@@ -3,7 +3,7 @@
   "schema": 2,
   "game": "zzz",
   "version": "3.4",
-  "revision": 4,
+  "revision": 5,
   "name": "The Finality of the Day",
   "patch": {
     "start": 1796162400,
@@ -347,6 +347,7 @@
       "post_id": "47619957"
     }
   ],
+  "quests": [],
   "new_stages": [
     {
       "type": "notorious_hunt",
@@ -381,8 +382,7 @@
     {
       "stage": 11,
       "agents": [
-        1401,
-        1651
+        1401
       ],
       "start": {
         "server": "2027-01-01T12:00"
@@ -390,7 +390,19 @@
       "end": {
         "server": "2027-01-12T15:00"
       }
+    },
+    {
+      "stage": 11,
+      "agents": [
+        1651
+      ],
+      "start": {
+        "server": "2027-01-01T12:00"
+      },
+      "end": {
+        "server": "2027-01-21T15:00"
+      }
     }
   ],
-  "updated_at": "2026-12-02T01:27:17+00:00"
+  "updated_at": "2026-12-06T18:02:23+00:00"
 }

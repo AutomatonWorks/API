@@ -3,7 +3,7 @@
   "schema": 2,
   "game": "gi",
   "version": "7.2",
-  "revision": 4,
+  "revision": 5,
   "name": "Hour of Ruin",
   "patch": {
     "start": 1793743200,
@@ -18,41 +18,8 @@
   "upcoming": null,
   "events": [
     {
-      "id": "archon-quest-hour-of-ruin",
-      "title": "Archon Quest \"Hour of Ruin\"",
-      "start": {
-        "utc": 1793743200
-      },
-      "end": {
-        "server": "2026-12-15T14:59"
-      },
-      "post_id": "47284167"
-    },
-    {
-      "id": "chronicle-of-polyphony",
-      "title": "Chronicle of Polyphony",
-      "start": {
-        "utc": 1793743200
-      },
-      "end": {
-        "server": "2026-12-14T03:59"
-      },
-      "post_id": "47297661"
-    },
-    {
-      "id": "polyphonic-season",
-      "title": "Polyphonic Season",
-      "start": {
-        "utc": 1793743200
-      },
-      "end": {
-        "server": "2026-11-05T09:59"
-      },
-      "post_id": "47298708"
-    },
-    {
-      "id": "repertoire-of-myriad-melodies-update-encounter-interlude-of-the-long-journey",
-      "title": "Repertoire of Myriad Melodies Update - Encounter: Interlude of the Long Journey",
+      "id": "encounter-interlude-of-the-long-journey",
+      "title": "Encounter: Interlude of the Long Journey",
       "start": {
         "utc": 1793743200
       },
@@ -60,6 +27,17 @@
         "server": "2026-12-15T14:59"
       },
       "post_id": "47284165"
+    },
+    {
+      "id": "raiment-collection-radiance-ablaze",
+      "title": "Raiment Collection: Radiance Ablaze",
+      "start": {
+        "utc": 1793743200
+      },
+      "end": {
+        "server": "2026-12-16T05:59"
+      },
+      "post_id": "47298205"
     },
     {
       "id": "where-kristall-roots-run-deep",
@@ -73,39 +51,6 @@
       "post_id": "47284163"
     },
     {
-      "id": "wonderland-treasures-frosty-court",
-      "title": "Wonderland Treasures: Frosty Court",
-      "start": {
-        "utc": 1793743200
-      },
-      "end": {
-        "server": "2026-12-15T14:59"
-      },
-      "post_id": "47297954"
-    },
-    {
-      "id": "wonderland-treasures-polyphonic-harmony",
-      "title": "Wonderland Treasures: Polyphonic Harmony",
-      "start": {
-        "utc": 1793743200
-      },
-      "end": {
-        "server": "2026-12-15T14:59"
-      },
-      "post_id": "47297661"
-    },
-    {
-      "id": "polyphonic-season",
-      "title": "Polyphonic Season",
-      "start": {
-        "server": "2026-11-05T10:00"
-      },
-      "end": {
-        "server": "2026-12-15T03:59"
-      },
-      "post_id": "47298708"
-    },
-    {
       "id": "stygian-onslaught",
       "title": "Stygian Onslaught",
       "start": {
@@ -117,8 +62,8 @@
       "post_id": "47375132"
     },
     {
-      "id": "stygian-onslaught",
-      "title": "Stygian Onslaught",
+      "id": "stygian-onslaught-disturbance-outbreak",
+      "title": "Stygian Onslaught: Disturbance Outbreak",
       "start": {
         "server": "2026-11-11T10:00"
       },
@@ -159,28 +104,6 @@
         "server": "2026-12-07T03:59"
       },
       "post_id": "47558481"
-    },
-    {
-      "id": "starlight-voyage-spontaneous-composition",
-      "title": "Starlight Voyage: Spontaneous Composition",
-      "start": {
-        "server": "2026-11-30T10:00"
-      },
-      "end": {
-        "server": "2026-12-14T03:59"
-      },
-      "post_id": "47597059"
-    },
-    {
-      "id": "starlight-voyage-spontaneous-composition",
-      "title": "Starlight Voyage: Spontaneous Composition",
-      "start": {
-        "server": "2026-11-30T10:00"
-      },
-      "end": {
-        "server": "2026-12-10T04:00"
-      },
-      "post_id": "47597059"
     }
   ],
   "banners": [
@@ -263,9 +186,34 @@
     }
   ],
   "store": [],
-  "bounties": [],
+  "bounties": [
+    {
+      "id": "LeyLineOverflow",
+      "title": "Ley Line Overflow",
+      "multiplier": 2,
+      "start": {
+        "server": "2026-12-07T04:00"
+      },
+      "end": {
+        "server": "2026-12-14T03:59"
+      },
+      "post_id": "47654970"
+    }
+  ],
   "battlepass": [],
+  "quests": [
+    {
+      "id": "archon-quest-hour-of-ruin",
+      "title": "Archon Quest \"Hour of Ruin\"",
+      "start": {
+        "utc": 1793743200
+      },
+      "end": {
+        "server": "2026-12-15T14:59"
+      },
+      "post_id": "47284167"
+    }
+  ],
   "new_stages": [],
-  "burnout": [],
-  "updated_at": "2026-12-02T01:27:54+00:00"
+  "updated_at": "2026-12-06T18:03:08+00:00"
 }
