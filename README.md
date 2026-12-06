@@ -27,7 +27,7 @@ Compare `version` and `revision`:
 
 ## Timed items
 
-Everything with a start and an end is split by what it is, one list each. All five lists are always there, empty when there's nothing:
+Everything with a start and an end is split by what it is, one list each. All six lists are always there, empty when there's nothing:
 
 | Key | What's in it |
 |---|---|
@@ -36,6 +36,9 @@ Everything with a start and an end is split by what it is, one list each. All fi
 | `store` | Outfits, bundles and other things on sale (for outfits, the dates are the discount window) |
 | `bounties` | Limited-time drop boosts, see below |
 | `battlepass` | New Eridu City Fund, Nameless Honor, Battle Pass |
+| `quests` | Story quests with a time window, like the extra rewards for clearing a new Archon Quest early |
+
+Miliastra Wonderland's seasons, pass, Event Odes, Miliastra Shop and Starlight Voyage are left out.
 
 Each item has `id`, `title`, `start`, `end` and `post_id` (the HoYoLAB post it came from).
 
