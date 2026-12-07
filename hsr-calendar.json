@@ -3,7 +3,7 @@
   "schema": 2,
   "game": "hsr",
   "version": "4.7",
-  "revision": 7,
+  "revision": 8,
   "name": "Now, Lay Laughter to All Stars",
   "patch": {
     "start": 1794348000,
@@ -38,6 +38,17 @@
         "utc": 1797976740
       },
       "post_id": null
+    },
+    {
+      "id": "aptitude-showcase-phase-i",
+      "title": "Aptitude Showcase",
+      "start": {
+        "utc": 1794348000
+      },
+      "end": {
+        "server": "2026-12-02T11:59"
+      },
+      "post_id": "47385253"
     },
     {
       "id": "come-with-me-take-the-journey",
@@ -139,17 +150,6 @@
       "post_id": "47394097"
     },
     {
-      "id": "astral-express-strategy-guide",
-      "title": "Astral Express Strategy Guide",
-      "start": {
-        "utc": 1794376800
-      },
-      "end": {
-        "utc": 1797955140
-      },
-      "post_id": "47464625"
-    },
-    {
       "id": "apocalyptic-shadow-navigator-s-netherveil",
       "title": "Apocalyptic Shadow: Navigator's Netherveil",
       "start": {
@@ -172,6 +172,17 @@
       "post_id": "47394097"
     },
     {
+      "id": "aptitude-showcase-phase-ii",
+      "title": "Aptitude Showcase",
+      "start": {
+        "server": "2026-12-02T12:00"
+      },
+      "end": {
+        "server": "2026-12-22T15:00"
+      },
+      "post_id": "47618004"
+    },
+    {
       "id": "memory-of-chaos-echo-of-darkness",
       "title": "Memory of Chaos: Echo of Darkness",
       "start": {
@@ -184,28 +195,6 @@
     }
   ],
   "banners": [
-    {
-      "id": "aptitude-showcase-character-trial-event",
-      "title": "\"Aptitude Showcase\" Character Trial Event",
-      "start": {
-        "utc": 1794348000
-      },
-      "end": {
-        "server": "2026-12-22T15:00"
-      },
-      "post_id": "47618004"
-    },
-    {
-      "id": "aptitude-showcase-character-trial-event",
-      "title": "\"Aptitude Showcase\" Character Trial Event",
-      "start": {
-        "utc": 1794348000
-      },
-      "end": {
-        "server": "2026-12-02T11:59"
-      },
-      "post_id": "47385253"
-    },
     {
       "id": "event-warp-phase-i",
       "title": "Event Warp: Phase I",
@@ -233,17 +222,6 @@
       "title": "Event Warp: Phase II",
       "start": {
         "utc": 1794348000
-      },
-      "end": {
-        "server": "2026-12-22T15:00"
-      },
-      "post_id": "47618004"
-    },
-    {
-      "id": "aptitude-showcase-character-trial-event",
-      "title": "\"Aptitude Showcase\" Character Trial Event",
-      "start": {
-        "server": "2026-12-02T12:00"
       },
       "end": {
         "server": "2026-12-22T15:00"
@@ -348,5 +326,5 @@
   ],
   "quests": [],
   "new_stages": [],
-  "updated_at": "2026-12-07T11:41:48+00:00"
+  "updated_at": "2026-12-07T12:12:19+00:00"
 }
