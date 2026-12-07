@@ -3,7 +3,7 @@
   "schema": 2,
   "game": "zzz",
   "version": "3.4",
-  "revision": 5,
+  "revision": 6,
   "name": "The Finality of the Day",
   "patch": {
     "start": 1796162400,
@@ -27,6 +27,17 @@
         "server": "2027-01-12T03:59"
       },
       "post_id": "47627486"
+    },
+    {
+      "id": "dawn-seeker-s-ticket",
+      "title": "Dawn Seeker's Ticket",
+      "start": {
+        "utc": 1796162400
+      },
+      "end": {
+        "utc": 1799791140
+      },
+      "post_id": "47610158"
     },
     {
       "id": "enigma-of-the-labyrinth-auction-tycoon",
@@ -106,6 +117,17 @@
       "post_id": "47627486"
     },
     {
+      "id": "the-final-callback-audition-stage",
+      "title": "The Final Callback - Audition Stage",
+      "start": {
+        "utc": 1796162400
+      },
+      "end": {
+        "server": "2027-01-12T14:59"
+      },
+      "post_id": "47607045"
+    },
+    {
       "id": "speak-your-mind-tea-party",
       "title": "Speak Your Mind Tea Party!",
       "start": {
@@ -114,7 +136,7 @@
       "end": {
         "server": "2027-01-04T03:59"
       },
-      "post_id": "47627486"
+      "post_id": "47710159"
     },
     {
       "id": "unbelievable-heart",
@@ -194,31 +216,9 @@
         "server": "2027-01-12T14:59"
       },
       "post_id": "47607045"
-    },
-    {
-      "id": "the-final-callback-audition-stage",
-      "title": "The Final Callback - Audition Stage",
-      "start": {
-        "utc": 1796162400
-      },
-      "end": {
-        "server": "2027-01-12T14:59"
-      },
-      "post_id": "47607045"
     }
   ],
   "store": [
-    {
-      "id": "dawn-seeker-s-ticket",
-      "title": "Dawn Seeker's Ticket",
-      "start": {
-        "utc": 1796162400
-      },
-      "end": {
-        "utc": 1799791140
-      },
-      "post_id": "47610158"
-    },
     {
       "id": "drive-tuning-supply",
       "title": "Drive Tuning Supply",
@@ -404,5 +404,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-06T18:02:23+00:00"
+  "updated_at": "2026-12-07T11:40:38+00:00"
 }
