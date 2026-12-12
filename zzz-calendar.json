@@ -3,7 +3,7 @@
   "schema": 2,
   "game": "zzz",
   "version": "3.4",
-  "revision": 6,
+  "revision": 7,
   "name": "The Finality of the Day",
   "patch": {
     "start": 1796162400,
@@ -319,7 +319,7 @@
       "end": {
         "server": "2026-12-19T03:59"
       },
-      "post_id": "47627486"
+      "post_id": "47754000"
     },
     {
       "id": "DataBounty",
@@ -404,5 +404,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-07T11:40:38+00:00"
+  "updated_at": "2026-12-12T00:05:44+00:00"
 }
