@@ -3,7 +3,7 @@
   "schema": 2,
   "game": "gi",
   "version": "7.2",
-  "revision": 7,
+  "revision": 8,
   "name": "Hour of Ruin",
   "patch": {
     "start": 1793743200,
@@ -113,6 +113,17 @@
         "server": "2026-12-07T03:59"
       },
       "post_id": "47558481"
+    },
+    {
+      "id": "raiment-collection-valor-unbound",
+      "title": "Raiment Collection: Valor Unbound",
+      "start": {
+        "utc": 1797372000
+      },
+      "end": {
+        "server": "2027-01-27T05:59"
+      },
+      "post_id": "47800507"
     }
   ],
   "banners": [
@@ -267,6 +278,30 @@
       "post_id": "47788142"
     }
   ],
+  "tcg": [
+    {
+      "id": "tcg-the-forge-realm-s-temper-endless-swarm",
+      "title": "TCG: The Forge Realm's Temper: Endless Swarm",
+      "start": {
+        "utc": 1793743200
+      },
+      "end": {
+        "utc": 1797372000
+      },
+      "post_id": "47284162"
+    },
+    {
+      "id": "tcg-heated-battle-mode-sprinting-stratagems",
+      "title": "TCG: Heated Battle Mode: Sprinting Stratagems",
+      "start": {
+        "server": "2026-11-21T10:00"
+      },
+      "end": {
+        "server": "2026-12-07T03:59"
+      },
+      "post_id": "47493297"
+    }
+  ],
   "new_stages": [],
-  "updated_at": "2026-12-15T00:12:49+00:00"
+  "updated_at": "2026-12-15T13:33:53+00:00"
 }
