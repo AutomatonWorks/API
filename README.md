@@ -27,7 +27,7 @@ Compare `version` and `revision`:
 
 ## Timed items
 
-Everything with a start and an end is split by what it is, one list each. All six lists are always there, empty when there's nothing:
+Everything with a start and an end is split by what it is, one list each. All seven lists are always there, empty when there's nothing:
 
 | Key | What's in it |
 |---|---|
@@ -37,6 +37,7 @@ Everything with a start and an end is split by what it is, one list each. All si
 | `bounties` | Limited-time drop boosts, see below |
 | `battlepass` | New Eridu City Fund, Nameless Honor, Battle Pass |
 | `quests` | Story quests with a time window, like the extra rewards for clearing a new Archon Quest early |
+| `tcg` | Genius Invokation TCG events (Heated Battle Mode, The Forge Realm's Temper), each titled `TCG: <name>` so one "tcg" filter drops them all |
 
 Miliastra Wonderland's seasons, pass, Event Odes, Miliastra Shop and Starlight Voyage are left out.
 
