@@ -3,7 +3,7 @@
   "schema": 2,
   "game": "gi",
   "version": "7.2",
-  "revision": 6,
+  "revision": 7,
   "name": "Hour of Ruin",
   "patch": {
     "start": 1793743200,
@@ -15,7 +15,16 @@
       "end": 1793743200
     }
   },
-  "upcoming": null,
+  "upcoming": {
+    "version": "7.3",
+    "name": "The World She Loves",
+    "start": 1797372000,
+    "maintenance_hours": 5,
+    "predownload": {
+      "start": 1797217806,
+      "end": 1797372000
+    }
+  },
   "events": [
     {
       "id": "encounter-interlude-of-the-long-journey",
@@ -183,6 +192,39 @@
         "server": "2026-12-15T14:59"
       },
       "post_id": "47494924"
+    },
+    {
+      "id": "darkest-night-turns-to-dawn",
+      "title": "Darkest Night Turns to Dawn",
+      "start": {
+        "utc": 1797372000
+      },
+      "end": {
+        "server": "2027-01-05T17:59"
+      },
+      "post_id": "47788145"
+    },
+    {
+      "id": "epitome-invocation",
+      "title": "Epitome Invocation",
+      "start": {
+        "utc": 1797372000
+      },
+      "end": {
+        "server": "2027-01-05T17:59"
+      },
+      "post_id": "47788145"
+    },
+    {
+      "id": "in-the-pale-star-s-service",
+      "title": "In the Pale Star's Service",
+      "start": {
+        "utc": 1797372000
+      },
+      "end": {
+        "server": "2027-01-05T17:59"
+      },
+      "post_id": "47788145"
     }
   ],
   "store": [],
@@ -212,8 +254,19 @@
         "server": "2026-12-15T14:59"
       },
       "post_id": "47284167"
+    },
+    {
+      "id": "archon-quest-the-world-she-loves",
+      "title": "Archon Quest \"The World She Loves\"",
+      "start": {
+        "utc": 1797372000
+      },
+      "end": {
+        "server": "2027-01-26T14:59"
+      },
+      "post_id": "47788142"
     }
   ],
   "new_stages": [],
-  "updated_at": "2026-12-06T18:30:48+00:00"
+  "updated_at": "2026-12-15T00:12:49+00:00"
 }

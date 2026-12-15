@@ -3,7 +3,7 @@
   "schema": 2,
   "game": "zzz",
   "version": "3.4",
-  "revision": 7,
+  "revision": 8,
   "name": "The Finality of the Day",
   "patch": {
     "start": 1796162400,
@@ -147,7 +147,7 @@
       "end": {
         "server": "2027-01-04T03:59"
       },
-      "post_id": "47627486"
+      "post_id": "47788146"
     },
     {
       "id": "en-nah-into-your-lap",
@@ -404,5 +404,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-12T00:05:44+00:00"
+  "updated_at": "2026-12-15T00:11:59+00:00"
 }
