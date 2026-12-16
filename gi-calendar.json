@@ -3,7 +3,7 @@
   "schema": 2,
   "game": "gi",
   "version": "7.3",
-  "revision": 2,
+  "revision": 3,
   "name": "The World She Loves",
   "patch": {
     "start": 1797372000,
@@ -27,6 +27,17 @@
         "utc": 1801000800
       },
       "post_id": "47800507"
+    },
+    {
+      "id": "a-study-in-divergence",
+      "title": "A Study in Divergence",
+      "start": {
+        "server": "2026-12-18T10:00"
+      },
+      "end": {
+        "server": "2026-12-28T03:59"
+      },
+      "post_id": "47811355"
     }
   ],
   "banners": [
@@ -94,5 +105,5 @@
     }
   ],
   "new_stages": [],
-  "updated_at": "2026-12-16T03:24:53+00:00"
+  "updated_at": "2026-12-16T23:35:06+00:00"
 }
