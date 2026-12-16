@@ -2,118 +2,21 @@
   "_comment_": "Do not edit by hand.",
   "schema": 2,
   "game": "gi",
-  "version": "7.2",
-  "revision": 8,
-  "name": "Hour of Ruin",
+  "version": "7.3",
+  "revision": 1,
+  "name": "The World She Loves",
   "patch": {
-    "start": 1793743200,
-    "end": 1797372000,
-    "days": 42,
-    "maintenance_hours": 5,
-    "predownload": {
-      "start": 1793589005,
-      "end": 1793743200
-    }
-  },
-  "upcoming": {
-    "version": "7.3",
-    "name": "The World She Loves",
     "start": 1797372000,
+    "end": 1801000800,
+    "days": 42,
     "maintenance_hours": 5,
     "predownload": {
       "start": 1797217806,
       "end": 1797372000
     }
   },
+  "upcoming": null,
   "events": [
-    {
-      "id": "encounter-interlude-of-the-long-journey",
-      "title": "Encounter: Interlude of the Long Journey",
-      "start": {
-        "utc": 1793743200
-      },
-      "end": {
-        "server": "2026-12-15T14:59"
-      },
-      "post_id": "47284165"
-    },
-    {
-      "id": "raiment-collection-radiance-ablaze",
-      "title": "Raiment Collection: Radiance Ablaze",
-      "start": {
-        "utc": 1793743200
-      },
-      "end": {
-        "server": "2026-12-16T05:59"
-      },
-      "post_id": "47298205"
-    },
-    {
-      "id": "the-grand-defense-defy-the-unjust-judgment",
-      "title": "The Grand Defense: Defy the Unjust Judgment",
-      "start": {
-        "utc": 1793743200
-      },
-      "end": {
-        "utc": 1797372000
-      },
-      "post_id": "47284166"
-    },
-    {
-      "id": "where-kristall-roots-run-deep",
-      "title": "Where Kristall Roots Run Deep",
-      "start": {
-        "utc": 1793743200
-      },
-      "end": {
-        "server": "2027-01-26T14:59"
-      },
-      "post_id": "47284163"
-    },
-    {
-      "id": "stygian-onslaught",
-      "title": "Stygian Onslaught",
-      "start": {
-        "server": "2026-11-11T10:00"
-      },
-      "end": {
-        "server": "2026-12-15T03:59"
-      },
-      "post_id": "47375132"
-    },
-    {
-      "id": "stygian-onslaught-disturbance-outbreak",
-      "title": "Stygian Onslaught: Disturbance Outbreak",
-      "start": {
-        "server": "2026-11-11T10:00"
-      },
-      "end": {
-        "server": "2026-11-21T03:59"
-      },
-      "post_id": "47375132"
-    },
-    {
-      "id": "stress-block-smashing-project",
-      "title": "Stress Block Smashing Project",
-      "start": {
-        "server": "2026-11-20T10:00"
-      },
-      "end": {
-        "server": "2026-11-30T03:59"
-      },
-      "post_id": "47482557"
-    },
-    {
-      "id": "frames-of-fierce-splendor",
-      "title": "Frames of Fierce Splendor",
-      "start": {
-        "server": "2026-11-27T10:00"
-      },
-      "end": {
-        "server": "2026-12-07T03:59"
-      },
-      "post_id": "47558481"
-    },
     {
       "id": "raiment-collection-valor-unbound",
       "title": "Raiment Collection: Valor Unbound",
@@ -127,83 +30,6 @@
     }
   ],
   "banners": [
-    {
-      "id": "chanson-of-many-waters",
-      "title": "Chanson of Many Waters",
-      "start": {
-        "utc": 1793743200
-      },
-      "end": {
-        "server": "2026-11-24T17:59"
-      },
-      "post_id": "47284168"
-    },
-    {
-      "id": "epitome-invocation",
-      "title": "Epitome Invocation",
-      "start": {
-        "utc": 1793743200
-      },
-      "end": {
-        "server": "2026-11-24T17:59"
-      },
-      "post_id": "47284168"
-    },
-    {
-      "id": "myriad-patterns-unfold",
-      "title": "Myriad Patterns Unfold",
-      "start": {
-        "utc": 1793743200
-      },
-      "end": {
-        "server": "2026-11-24T17:59"
-      },
-      "post_id": "47284168"
-    },
-    {
-      "id": "epitome-invocation",
-      "title": "Epitome Invocation",
-      "start": {
-        "server": "2026-11-24T18:00"
-      },
-      "end": {
-        "server": "2026-12-15T14:59"
-      },
-      "post_id": "47494924"
-    },
-    {
-      "id": "harmonious-abundance",
-      "title": "Harmonious Abundance",
-      "start": {
-        "server": "2026-11-24T18:00"
-      },
-      "end": {
-        "server": "2026-12-15T14:59"
-      },
-      "post_id": "47494924"
-    },
-    {
-      "id": "names-forged-beneath-blazing-skies",
-      "title": "Names Forged Beneath Blazing Skies",
-      "start": {
-        "server": "2026-11-24T18:00"
-      },
-      "end": {
-        "server": "2026-12-15T14:59"
-      },
-      "post_id": "47494924"
-    },
-    {
-      "id": "ya-hoho-compendium",
-      "title": "Ya-hoho! Compendium",
-      "start": {
-        "server": "2026-11-24T18:00"
-      },
-      "end": {
-        "server": "2026-12-15T14:59"
-      },
-      "post_id": "47494924"
-    },
     {
       "id": "darkest-night-turns-to-dawn",
       "title": "Darkest Night Turns to Dawn",
@@ -239,33 +65,9 @@
     }
   ],
   "store": [],
-  "bounties": [
-    {
-      "id": "LeyLineOverflow",
-      "title": "Ley Line Overflow",
-      "multiplier": 2,
-      "start": {
-        "server": "2026-12-07T04:00"
-      },
-      "end": {
-        "server": "2026-12-14T03:59"
-      },
-      "post_id": "47654970"
-    }
-  ],
+  "bounties": [],
   "battlepass": [],
   "quests": [
-    {
-      "id": "archon-quest-hour-of-ruin",
-      "title": "Archon Quest \"Hour of Ruin\"",
-      "start": {
-        "utc": 1793743200
-      },
-      "end": {
-        "server": "2026-12-15T14:59"
-      },
-      "post_id": "47284167"
-    },
     {
       "id": "archon-quest-the-world-she-loves",
       "title": "Archon Quest \"The World She Loves\"",
@@ -280,28 +82,17 @@
   ],
   "tcg": [
     {
-      "id": "tcg-the-forge-realm-s-temper-endless-swarm",
-      "title": "TCG: The Forge Realm's Temper: Endless Swarm",
+      "id": "tcg-the-forge-realm-s-temper-game-of-wits",
+      "title": "TCG: The Forge Realm's Temper: Game of Wits",
       "start": {
-        "utc": 1793743200
-      },
-      "end": {
         "utc": 1797372000
       },
-      "post_id": "47284162"
-    },
-    {
-      "id": "tcg-heated-battle-mode-sprinting-stratagems",
-      "title": "TCG: Heated Battle Mode: Sprinting Stratagems",
-      "start": {
-        "server": "2026-11-21T10:00"
-      },
       "end": {
-        "server": "2026-12-07T03:59"
+        "utc": 1801000800
       },
-      "post_id": "47493297"
+      "post_id": "47788143"
     }
   ],
   "new_stages": [],
-  "updated_at": "2026-12-15T13:33:53+00:00"
+  "updated_at": "2026-12-16T03:06:20+00:00"
 }
