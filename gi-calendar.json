@@ -3,7 +3,7 @@
   "schema": 2,
   "game": "gi",
   "version": "7.3",
-  "revision": 1,
+  "revision": 2,
   "name": "The World She Loves",
   "patch": {
     "start": 1797372000,
@@ -24,7 +24,7 @@
         "utc": 1797372000
       },
       "end": {
-        "server": "2027-01-27T05:59"
+        "utc": 1801000800
       },
       "post_id": "47800507"
     }
@@ -94,5 +94,5 @@
     }
   ],
   "new_stages": [],
-  "updated_at": "2026-12-16T03:06:20+00:00"
+  "updated_at": "2026-12-16T03:24:53+00:00"
 }
