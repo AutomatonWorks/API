@@ -3,7 +3,7 @@
   "schema": 2,
   "game": "hsr",
   "version": "4.7",
-  "revision": 10,
+  "revision": 11,
   "name": "Now, Lay Laughter to All Stars",
   "patch": {
     "start": 1794348000,
@@ -15,7 +15,16 @@
       "end": 1794348000
     }
   },
-  "upcoming": null,
+  "upcoming": {
+    "version": "4.8",
+    "name": "Traveler from the Film Reel",
+    "start": 1797976800,
+    "maintenance_hours": 5,
+    "predownload": {
+      "start": 1797832800,
+      "end": 1797976800
+    }
+  },
   "events": [
     {
       "id": "affinitive-starveil",
@@ -295,6 +304,39 @@
         "utc": 1797969540
       },
       "post_id": "47252509"
+    },
+    {
+      "id": "contract-shop-update",
+      "title": "Contract Shop Update",
+      "start": {
+        "utc": 1797976800
+      },
+      "end": {
+        "utc": 1801425540
+      },
+      "post_id": "47758004"
+    },
+    {
+      "id": "special-discount-price",
+      "title": "Special Discount Price",
+      "start": {
+        "utc": 1797976800
+      },
+      "end": {
+        "utc": 1801425540
+      },
+      "post_id": "47758004"
+    },
+    {
+      "id": "yao-guang-s-outfit-fleeting-glow-special-discount",
+      "title": "Yao Guang's Outfit \"Fleeting Glow\" Special Discount",
+      "start": {
+        "utc": 1797976800
+      },
+      "end": {
+        "utc": 1801425540
+      },
+      "post_id": "47758004"
     }
   ],
   "bounties": [
@@ -334,10 +376,21 @@
         "server": "2026-12-21T03:59"
       },
       "post_id": "47351677"
+    },
+    {
+      "id": "nameless-honor",
+      "title": "Nameless Honor",
+      "start": {
+        "utc": 1797976800
+      },
+      "end": {
+        "utc": 1801425540
+      },
+      "post_id": "47868266"
     }
   ],
   "quests": [],
   "tcg": [],
   "new_stages": [],
-  "updated_at": "2026-12-15T13:34:32+00:00"
+  "updated_at": "2026-12-21T23:38:30+00:00"
 }

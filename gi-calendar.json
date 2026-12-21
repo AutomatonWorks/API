@@ -3,7 +3,7 @@
   "schema": 2,
   "game": "gi",
   "version": "7.3",
-  "revision": 3,
+  "revision": 4,
   "name": "The World She Loves",
   "patch": {
     "start": 1797372000,
@@ -38,6 +38,28 @@
         "server": "2026-12-28T03:59"
       },
       "post_id": "47811355"
+    },
+    {
+      "id": "stygian-onslaught",
+      "title": "Stygian Onslaught",
+      "start": {
+        "server": "2026-12-23T10:00"
+      },
+      "end": {
+        "server": "2027-01-26T03:59"
+      },
+      "post_id": "47893012"
+    },
+    {
+      "id": "stygian-onslaught-disturbance-outbreak",
+      "title": "Stygian Onslaught: Disturbance Outbreak",
+      "start": {
+        "server": "2026-12-23T10:00"
+      },
+      "end": {
+        "server": "2027-01-02T03:59"
+      },
+      "post_id": "47893012"
     }
   ],
   "banners": [
@@ -105,5 +127,5 @@
     }
   ],
   "new_stages": [],
-  "updated_at": "2026-12-16T23:35:06+00:00"
+  "updated_at": "2026-12-21T23:37:51+00:00"
 }

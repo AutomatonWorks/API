@@ -3,7 +3,7 @@
   "schema": 2,
   "game": "zzz",
   "version": "3.4",
-  "revision": 9,
+  "revision": 10,
   "name": "The Finality of the Day",
   "patch": {
     "start": 1796162400,
@@ -151,14 +151,14 @@
     },
     {
       "id": "en-nah-into-your-lap",
-      "title": "\"En-Nah\" Into Your Lap",
+      "title": "'En-Nah' Into Your Lap",
       "start": {
         "server": "2026-12-23T10:00"
       },
       "end": {
         "server": "2027-01-12T03:59"
       },
-      "post_id": "47627486"
+      "post_id": "47893013"
     },
     {
       "id": "operation-maximum-decibels",
@@ -169,7 +169,7 @@
       "end": {
         "server": "2027-01-12T03:59"
       },
-      "post_id": "47627486"
+      "post_id": "47893246"
     },
     {
       "id": "starbound-rendezvous",
@@ -180,7 +180,7 @@
       "end": {
         "server": "2027-01-12T03:59"
       },
-      "post_id": "47627486"
+      "post_id": "47893134"
     },
     {
       "id": "snap-tracking-hot-topics",
@@ -405,5 +405,5 @@
       }
     }
   ],
-  "updated_at": "2026-12-15T13:33:03+00:00"
+  "updated_at": "2026-12-21T23:37:26+00:00"
 }
