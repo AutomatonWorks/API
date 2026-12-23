@@ -3,7 +3,7 @@
   "schema": 2,
   "game": "hsr",
   "version": "4.8",
-  "revision": 1,
+  "revision": 2,
   "name": "Traveler from the Film Reel",
   "patch": {
     "start": 1797976800,
@@ -17,6 +17,17 @@
   },
   "upcoming": null,
   "events": [
+    {
+      "id": "planarcadia-reverie",
+      "title": "Planarcadia Reverie",
+      "start": {
+        "server": "2026-12-21T04:00"
+      },
+      "end": {
+        "utc": 1801425599
+      },
+      "post_id": null
+    },
     {
       "id": "aptitude-showcase-phase-i",
       "title": "Aptitude Showcase",
@@ -176,7 +187,20 @@
       "post_id": "47758004"
     }
   ],
-  "bounties": [],
+  "bounties": [
+    {
+      "id": "PlanarFissure",
+      "title": "Planar Fissure",
+      "multiplier": 2,
+      "start": {
+        "server": "2027-01-04T04:00"
+      },
+      "end": {
+        "server": "2027-01-18T03:59"
+      },
+      "post_id": null
+    }
+  ],
   "battlepass": [
     {
       "id": "nameless-honor",
@@ -193,5 +217,5 @@
   "quests": [],
   "tcg": [],
   "new_stages": [],
-  "updated_at": "2026-12-22T23:38:48+00:00"
+  "updated_at": "2026-12-23T23:39:58+00:00"
 }
