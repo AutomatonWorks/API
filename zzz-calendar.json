@@ -3,7 +3,7 @@
   "schema": 2,
   "game": "zzz",
   "version": "3.4",
-  "revision": 10,
+  "revision": 11,
   "name": "The Finality of the Day",
   "patch": {
     "start": 1796162400,
@@ -405,5 +405,556 @@
       }
     }
   ],
-  "updated_at": "2026-12-21T23:37:26+00:00"
+  "agents": [
+    {
+      "id": 1011,
+      "name": "Anby",
+      "rank": "A",
+      "icons": [
+        "IconRole01"
+      ]
+    },
+    {
+      "id": 1021,
+      "name": "Nekomata",
+      "rank": "S",
+      "icons": [
+        "IconRole11"
+      ]
+    },
+    {
+      "id": 1031,
+      "name": "Nicole",
+      "rank": "A",
+      "icons": [
+        "IconRole12",
+        "IconRole12_01"
+      ]
+    },
+    {
+      "id": 1041,
+      "name": "Soldier 11",
+      "rank": "S",
+      "icons": [
+        "IconRole05"
+      ]
+    },
+    {
+      "id": 1051,
+      "name": "Yidhari",
+      "rank": "S",
+      "icons": [
+        "IconRole52"
+      ]
+    },
+    {
+      "id": 1061,
+      "name": "Corin",
+      "rank": "A",
+      "icons": [
+        "IconRole09"
+      ]
+    },
+    {
+      "id": 1071,
+      "name": "Caesar",
+      "rank": "S",
+      "icons": [
+        "IconRole25"
+      ]
+    },
+    {
+      "id": 1081,
+      "name": "Billy",
+      "rank": "A",
+      "icons": [
+        "IconRole10"
+      ]
+    },
+    {
+      "id": 1091,
+      "name": "Miyabi",
+      "rank": "S",
+      "icons": [
+        "IconRole13",
+        "IconRole13_01"
+      ]
+    },
+    {
+      "id": 1101,
+      "name": "Koleda",
+      "rank": "S",
+      "icons": [
+        "IconRole14"
+      ]
+    },
+    {
+      "id": 1111,
+      "name": "Anton",
+      "rank": "A",
+      "icons": [
+        "IconRole15"
+      ]
+    },
+    {
+      "id": 1121,
+      "name": "Ben",
+      "rank": "A",
+      "icons": [
+        "IconRole16"
+      ]
+    },
+    {
+      "id": 1131,
+      "name": "Soukaku",
+      "rank": "A",
+      "icons": [
+        "IconRole17"
+      ]
+    },
+    {
+      "id": 1141,
+      "name": "Lycaon",
+      "rank": "S",
+      "icons": [
+        "IconRole18"
+      ]
+    },
+    {
+      "id": 1151,
+      "name": "Lucy",
+      "rank": "A",
+      "icons": [
+        "IconRole27",
+        "IconRole27_01"
+      ]
+    },
+    {
+      "id": 1161,
+      "name": "Lighter",
+      "rank": "S",
+      "icons": [
+        "IconRole26"
+      ]
+    },
+    {
+      "id": 1171,
+      "name": "Burnice",
+      "rank": "S",
+      "icons": [
+        "IconRole32"
+      ]
+    },
+    {
+      "id": 1181,
+      "name": "Grace",
+      "rank": "S",
+      "icons": [
+        "IconRole20"
+      ]
+    },
+    {
+      "id": 1191,
+      "name": "Ellen",
+      "rank": "S",
+      "icons": [
+        "IconRole21",
+        "IconRole21_01"
+      ]
+    },
+    {
+      "id": 1201,
+      "name": "Harumasa",
+      "rank": "S",
+      "icons": [
+        "IconRole35"
+      ]
+    },
+    {
+      "id": 1211,
+      "name": "Rina",
+      "rank": "S",
+      "icons": [
+        "IconRole22"
+      ]
+    },
+    {
+      "id": 1221,
+      "name": "Yanagi",
+      "rank": "S",
+      "icons": [
+        "IconRole31"
+      ]
+    },
+    {
+      "id": 1241,
+      "name": "Zhu Yuan",
+      "rank": "S",
+      "icons": [
+        "IconRole23"
+      ]
+    },
+    {
+      "id": 1251,
+      "name": "Qingyi",
+      "rank": "S",
+      "icons": [
+        "IconRole29"
+      ]
+    },
+    {
+      "id": 1261,
+      "name": "Jane",
+      "rank": "S",
+      "icons": [
+        "IconRole24",
+        "IconRole24_01"
+      ]
+    },
+    {
+      "id": 1271,
+      "name": "Seth",
+      "rank": "A",
+      "icons": [
+        "IconRole30"
+      ]
+    },
+    {
+      "id": 1281,
+      "name": "Piper",
+      "rank": "A",
+      "icons": [
+        "IconRole28"
+      ]
+    },
+    {
+      "id": 1291,
+      "name": "Hugo",
+      "rank": "S",
+      "icons": [
+        "IconRole42"
+      ]
+    },
+    {
+      "id": 1301,
+      "name": "Orphie & Magus",
+      "rank": "S",
+      "icons": [
+        "IconRole49"
+      ]
+    },
+    {
+      "id": 1311,
+      "name": "Astra Yao",
+      "rank": "S",
+      "icons": [
+        "IconRole36",
+        "IconRole36_01"
+      ]
+    },
+    {
+      "id": 1321,
+      "name": "Evelyn",
+      "rank": "S",
+      "icons": [
+        "IconRole37"
+      ]
+    },
+    {
+      "id": 1331,
+      "name": "Vivian",
+      "rank": "S",
+      "icons": [
+        "IconRole41",
+        "IconRole41_01"
+      ]
+    },
+    {
+      "id": 1341,
+      "name": "Zhao",
+      "rank": "S",
+      "icons": [
+        "IconRole56"
+      ]
+    },
+    {
+      "id": 1351,
+      "name": "Pulchra",
+      "rank": "A",
+      "icons": [
+        "IconRole38"
+      ]
+    },
+    {
+      "id": 1361,
+      "name": "Trigger",
+      "rank": "S",
+      "icons": [
+        "IconRole39"
+      ]
+    },
+    {
+      "id": 1371,
+      "name": "Yixuan",
+      "rank": "S",
+      "icons": [
+        "IconRole44",
+        "IconRole44_01"
+      ]
+    },
+    {
+      "id": 1381,
+      "name": "Soldier 0 - Anby",
+      "rank": "S",
+      "icons": [
+        "IconRole40"
+      ]
+    },
+    {
+      "id": 1391,
+      "name": "Ju Fufu",
+      "rank": "S",
+      "icons": [
+        "IconRole43"
+      ]
+    },
+    {
+      "id": 1401,
+      "name": "Alice",
+      "rank": "S",
+      "icons": [
+        "IconRole46",
+        "IconRole46_01"
+      ]
+    },
+    {
+      "id": 1411,
+      "name": "Yuzuha",
+      "rank": "S",
+      "icons": [
+        "IconRole47",
+        "IconRole47_01"
+      ]
+    },
+    {
+      "id": 1421,
+      "name": "Pan Yinhu",
+      "rank": "A",
+      "icons": [
+        "IconRole45",
+        "IconRole45_01"
+      ]
+    },
+    {
+      "id": 1431,
+      "name": "Ye Shunguang",
+      "rank": "S",
+      "icons": [
+        "IconRole55",
+        "IconRole55_01"
+      ]
+    },
+    {
+      "id": 1441,
+      "name": "Manato",
+      "rank": "A",
+      "icons": [
+        "IconRole51",
+        "IconRole51_01"
+      ]
+    },
+    {
+      "id": 1451,
+      "name": "Lucia",
+      "rank": "S",
+      "icons": [
+        "IconRole50"
+      ]
+    },
+    {
+      "id": 1461,
+      "name": "Seed",
+      "rank": "S",
+      "icons": [
+        "IconRole48"
+      ]
+    },
+    {
+      "id": 1471,
+      "name": "Banyue",
+      "rank": "S",
+      "icons": [
+        "IconRole53"
+      ]
+    },
+    {
+      "id": 1481,
+      "name": "Dialyn",
+      "rank": "S",
+      "icons": [
+        "IconRole54"
+      ]
+    },
+    {
+      "id": 1491,
+      "name": "Sunna",
+      "rank": "S",
+      "icons": [
+        "IconRole58",
+        "IconRole58_01",
+        "IconRole58_02"
+      ]
+    },
+    {
+      "id": 1501,
+      "name": "Aria",
+      "rank": "S",
+      "icons": [
+        "IconRole57",
+        "IconRole57_01",
+        "IconRole57_02"
+      ]
+    },
+    {
+      "id": 1511,
+      "name": "Nangong Yu",
+      "rank": "S",
+      "icons": [
+        "IconRole59",
+        "IconRole59_01",
+        "IconRole59_02"
+      ]
+    },
+    {
+      "id": 1521,
+      "name": "Cissia",
+      "rank": "S",
+      "icons": [
+        "IconRole60"
+      ]
+    },
+    {
+      "id": 1531,
+      "name": "Starlight - Billy",
+      "rank": "S",
+      "icons": [
+        "IconRole62"
+      ]
+    },
+    {
+      "id": 1541,
+      "name": "Promeia",
+      "rank": "S",
+      "icons": [
+        "IconRole61"
+      ]
+    },
+    {
+      "id": 1551,
+      "name": "Pyrois",
+      "rank": "S",
+      "icons": [
+        "IconRole63"
+      ]
+    },
+    {
+      "id": 1561,
+      "name": "Velina",
+      "rank": "S",
+      "icons": [
+        "IconRole64",
+        "IconRole64_01"
+      ]
+    },
+    {
+      "id": 1571,
+      "name": "Norma",
+      "rank": "S",
+      "icons": [
+        "IconRole65"
+      ]
+    },
+    {
+      "id": 1581,
+      "name": "Remielle",
+      "rank": "S",
+      "icons": [
+        "IconRole67",
+        "IconRole67_02",
+        "IconRole67_01",
+        "IconRole67_03"
+      ]
+    },
+    {
+      "id": 1591,
+      "name": "Sigrid",
+      "rank": "S",
+      "icons": [
+        "IconRole66",
+        "IconRole66_01"
+      ]
+    },
+    {
+      "id": 1601,
+      "name": "Sunbringer",
+      "rank": "S",
+      "icons": [
+        "IconRole1601",
+        "IconRole1601_01"
+      ]
+    },
+    {
+      "id": 1611,
+      "name": "Claret",
+      "rank": "S",
+      "icons": [
+        "IconRole1611"
+      ]
+    },
+    {
+      "id": 1621,
+      "name": "Roxy",
+      "rank": "S",
+      "icons": [
+        "IconRole68"
+      ]
+    },
+    {
+      "id": 1631,
+      "name": "Severian",
+      "rank": "S",
+      "icons": [
+        "IconRole1631",
+        "IconRole1631_01"
+      ]
+    },
+    {
+      "id": 1641,
+      "name": "Phoenix",
+      "rank": "S",
+      "icons": [
+        "IconRole1641",
+        "IconRole1641_01",
+        "IconRole1641_02"
+      ]
+    },
+    {
+      "id": 1651,
+      "name": "Kafka",
+      "rank": "S",
+      "icons": [
+        "IconRole1651"
+      ]
+    },
+    {
+      "id": 1661,
+      "name": "Robin",
+      "rank": "S",
+      "icons": [
+        "IconRole1661",
+        "IconRole1661_01"
+      ]
+    }
+  ],
+  "updated_at": "2026-12-24T23:39:36+00:00"
 }
