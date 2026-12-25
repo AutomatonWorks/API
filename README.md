@@ -62,6 +62,7 @@ Each item has `id`, `title`, `start`, `end` and `post_id` (the HoYoLAB post it c
 - `id`: the agent's game id, the same as in `burnout`.
 - `name`: the short name the game shows in the squad screen.
 - `rank`: `S` or `A`.
+- `specialty`: `attack`, `stun`, `anomaly`, `support`, `defense`, `rupture` or `armorer`, `null` for one we don't know yet.
 - `icons`: the icon name of each outfit, the default one first.
 
 ## Bounties
