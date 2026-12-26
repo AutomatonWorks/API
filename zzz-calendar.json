@@ -3,7 +3,7 @@
   "schema": 2,
   "game": "zzz",
   "version": "3.4",
-  "revision": 11,
+  "revision": 12,
   "name": "The Finality of the Day",
   "patch": {
     "start": 1796162400,
@@ -410,6 +410,7 @@
       "id": 1011,
       "name": "Anby",
       "rank": "A",
+      "specialty": "stun",
       "icons": [
         "IconRole01"
       ]
@@ -418,6 +419,7 @@
       "id": 1021,
       "name": "Nekomata",
       "rank": "S",
+      "specialty": "attack",
       "icons": [
         "IconRole11"
       ]
@@ -426,6 +428,7 @@
       "id": 1031,
       "name": "Nicole",
       "rank": "A",
+      "specialty": "support",
       "icons": [
         "IconRole12",
         "IconRole12_01"
@@ -435,6 +438,7 @@
       "id": 1041,
       "name": "Soldier 11",
       "rank": "S",
+      "specialty": "attack",
       "icons": [
         "IconRole05"
       ]
@@ -443,6 +447,7 @@
       "id": 1051,
       "name": "Yidhari",
       "rank": "S",
+      "specialty": "rupture",
       "icons": [
         "IconRole52"
       ]
@@ -451,6 +456,7 @@
       "id": 1061,
       "name": "Corin",
       "rank": "A",
+      "specialty": "attack",
       "icons": [
         "IconRole09"
       ]
@@ -459,6 +465,7 @@
       "id": 1071,
       "name": "Caesar",
       "rank": "S",
+      "specialty": "defense",
       "icons": [
         "IconRole25"
       ]
@@ -467,6 +474,7 @@
       "id": 1081,
       "name": "Billy",
       "rank": "A",
+      "specialty": "attack",
       "icons": [
         "IconRole10"
       ]
@@ -475,6 +483,7 @@
       "id": 1091,
       "name": "Miyabi",
       "rank": "S",
+      "specialty": "anomaly",
       "icons": [
         "IconRole13",
         "IconRole13_01"
@@ -484,6 +493,7 @@
       "id": 1101,
       "name": "Koleda",
       "rank": "S",
+      "specialty": "stun",
       "icons": [
         "IconRole14"
       ]
@@ -492,6 +502,7 @@
       "id": 1111,
       "name": "Anton",
       "rank": "A",
+      "specialty": "attack",
       "icons": [
         "IconRole15"
       ]
@@ -500,6 +511,7 @@
       "id": 1121,
       "name": "Ben",
       "rank": "A",
+      "specialty": "defense",
       "icons": [
         "IconRole16"
       ]
@@ -508,6 +520,7 @@
       "id": 1131,
       "name": "Soukaku",
       "rank": "A",
+      "specialty": "support",
       "icons": [
         "IconRole17"
       ]
@@ -516,6 +529,7 @@
       "id": 1141,
       "name": "Lycaon",
       "rank": "S",
+      "specialty": "stun",
       "icons": [
         "IconRole18"
       ]
@@ -524,6 +538,7 @@
       "id": 1151,
       "name": "Lucy",
       "rank": "A",
+      "specialty": "support",
       "icons": [
         "IconRole27",
         "IconRole27_01"
@@ -533,6 +548,7 @@
       "id": 1161,
       "name": "Lighter",
       "rank": "S",
+      "specialty": "stun",
       "icons": [
         "IconRole26"
       ]
@@ -541,6 +557,7 @@
       "id": 1171,
       "name": "Burnice",
       "rank": "S",
+      "specialty": "anomaly",
       "icons": [
         "IconRole32"
       ]
@@ -549,6 +566,7 @@
       "id": 1181,
       "name": "Grace",
       "rank": "S",
+      "specialty": "anomaly",
       "icons": [
         "IconRole20"
       ]
@@ -557,6 +575,7 @@
       "id": 1191,
       "name": "Ellen",
       "rank": "S",
+      "specialty": "attack",
       "icons": [
         "IconRole21",
         "IconRole21_01"
@@ -566,6 +585,7 @@
       "id": 1201,
       "name": "Harumasa",
       "rank": "S",
+      "specialty": "attack",
       "icons": [
         "IconRole35"
       ]
@@ -574,6 +594,7 @@
       "id": 1211,
       "name": "Rina",
       "rank": "S",
+      "specialty": "support",
       "icons": [
         "IconRole22"
       ]
@@ -582,6 +603,7 @@
       "id": 1221,
       "name": "Yanagi",
       "rank": "S",
+      "specialty": "anomaly",
       "icons": [
         "IconRole31"
       ]
@@ -590,6 +612,7 @@
       "id": 1241,
       "name": "Zhu Yuan",
       "rank": "S",
+      "specialty": "attack",
       "icons": [
         "IconRole23"
       ]
@@ -598,6 +621,7 @@
       "id": 1251,
       "name": "Qingyi",
       "rank": "S",
+      "specialty": "stun",
       "icons": [
         "IconRole29"
       ]
@@ -606,6 +630,7 @@
       "id": 1261,
       "name": "Jane",
       "rank": "S",
+      "specialty": "anomaly",
       "icons": [
         "IconRole24",
         "IconRole24_01"
@@ -615,6 +640,7 @@
       "id": 1271,
       "name": "Seth",
       "rank": "A",
+      "specialty": "defense",
       "icons": [
         "IconRole30"
       ]
@@ -623,6 +649,7 @@
       "id": 1281,
       "name": "Piper",
       "rank": "A",
+      "specialty": "anomaly",
       "icons": [
         "IconRole28"
       ]
@@ -631,6 +658,7 @@
       "id": 1291,
       "name": "Hugo",
       "rank": "S",
+      "specialty": "attack",
       "icons": [
         "IconRole42"
       ]
@@ -639,6 +667,7 @@
       "id": 1301,
       "name": "Orphie & Magus",
       "rank": "S",
+      "specialty": "attack",
       "icons": [
         "IconRole49"
       ]
@@ -647,6 +676,7 @@
       "id": 1311,
       "name": "Astra Yao",
       "rank": "S",
+      "specialty": "support",
       "icons": [
         "IconRole36",
         "IconRole36_01"
@@ -656,6 +686,7 @@
       "id": 1321,
       "name": "Evelyn",
       "rank": "S",
+      "specialty": "attack",
       "icons": [
         "IconRole37"
       ]
@@ -664,6 +695,7 @@
       "id": 1331,
       "name": "Vivian",
       "rank": "S",
+      "specialty": "anomaly",
       "icons": [
         "IconRole41",
         "IconRole41_01"
@@ -673,6 +705,7 @@
       "id": 1341,
       "name": "Zhao",
       "rank": "S",
+      "specialty": "defense",
       "icons": [
         "IconRole56"
       ]
@@ -681,6 +714,7 @@
       "id": 1351,
       "name": "Pulchra",
       "rank": "A",
+      "specialty": "stun",
       "icons": [
         "IconRole38"
       ]
@@ -689,6 +723,7 @@
       "id": 1361,
       "name": "Trigger",
       "rank": "S",
+      "specialty": "stun",
       "icons": [
         "IconRole39"
       ]
@@ -697,6 +732,7 @@
       "id": 1371,
       "name": "Yixuan",
       "rank": "S",
+      "specialty": "rupture",
       "icons": [
         "IconRole44",
         "IconRole44_01"
@@ -706,6 +742,7 @@
       "id": 1381,
       "name": "Soldier 0 - Anby",
       "rank": "S",
+      "specialty": "attack",
       "icons": [
         "IconRole40"
       ]
@@ -714,6 +751,7 @@
       "id": 1391,
       "name": "Ju Fufu",
       "rank": "S",
+      "specialty": "stun",
       "icons": [
         "IconRole43"
       ]
@@ -722,6 +760,7 @@
       "id": 1401,
       "name": "Alice",
       "rank": "S",
+      "specialty": "anomaly",
       "icons": [
         "IconRole46",
         "IconRole46_01"
@@ -731,6 +770,7 @@
       "id": 1411,
       "name": "Yuzuha",
       "rank": "S",
+      "specialty": "support",
       "icons": [
         "IconRole47",
         "IconRole47_01"
@@ -740,6 +780,7 @@
       "id": 1421,
       "name": "Pan Yinhu",
       "rank": "A",
+      "specialty": "defense",
       "icons": [
         "IconRole45",
         "IconRole45_01"
@@ -749,6 +790,7 @@
       "id": 1431,
       "name": "Ye Shunguang",
       "rank": "S",
+      "specialty": "attack",
       "icons": [
         "IconRole55",
         "IconRole55_01"
@@ -758,6 +800,7 @@
       "id": 1441,
       "name": "Manato",
       "rank": "A",
+      "specialty": "rupture",
       "icons": [
         "IconRole51",
         "IconRole51_01"
@@ -767,6 +810,7 @@
       "id": 1451,
       "name": "Lucia",
       "rank": "S",
+      "specialty": "support",
       "icons": [
         "IconRole50"
       ]
@@ -775,6 +819,7 @@
       "id": 1461,
       "name": "Seed",
       "rank": "S",
+      "specialty": "attack",
       "icons": [
         "IconRole48"
       ]
@@ -783,6 +828,7 @@
       "id": 1471,
       "name": "Banyue",
       "rank": "S",
+      "specialty": "rupture",
       "icons": [
         "IconRole53"
       ]
@@ -791,6 +837,7 @@
       "id": 1481,
       "name": "Dialyn",
       "rank": "S",
+      "specialty": "stun",
       "icons": [
         "IconRole54"
       ]
@@ -799,6 +846,7 @@
       "id": 1491,
       "name": "Sunna",
       "rank": "S",
+      "specialty": "support",
       "icons": [
         "IconRole58",
         "IconRole58_01",
@@ -809,6 +857,7 @@
       "id": 1501,
       "name": "Aria",
       "rank": "S",
+      "specialty": "anomaly",
       "icons": [
         "IconRole57",
         "IconRole57_01",
@@ -819,6 +868,7 @@
       "id": 1511,
       "name": "Nangong Yu",
       "rank": "S",
+      "specialty": "stun",
       "icons": [
         "IconRole59",
         "IconRole59_01",
@@ -829,6 +879,7 @@
       "id": 1521,
       "name": "Cissia",
       "rank": "S",
+      "specialty": "attack",
       "icons": [
         "IconRole60"
       ]
@@ -837,6 +888,7 @@
       "id": 1531,
       "name": "Starlight - Billy",
       "rank": "S",
+      "specialty": "rupture",
       "icons": [
         "IconRole62"
       ]
@@ -845,6 +897,7 @@
       "id": 1541,
       "name": "Promeia",
       "rank": "S",
+      "specialty": "anomaly",
       "icons": [
         "IconRole61"
       ]
@@ -853,6 +906,7 @@
       "id": 1551,
       "name": "Pyrois",
       "rank": "S",
+      "specialty": "attack",
       "icons": [
         "IconRole63"
       ]
@@ -861,6 +915,7 @@
       "id": 1561,
       "name": "Velina",
       "rank": "S",
+      "specialty": "anomaly",
       "icons": [
         "IconRole64",
         "IconRole64_01"
@@ -870,6 +925,7 @@
       "id": 1571,
       "name": "Norma",
       "rank": "S",
+      "specialty": "stun",
       "icons": [
         "IconRole65"
       ]
@@ -878,6 +934,7 @@
       "id": 1581,
       "name": "Remielle",
       "rank": "S",
+      "specialty": "anomaly",
       "icons": [
         "IconRole67",
         "IconRole67_02",
@@ -889,6 +946,7 @@
       "id": 1591,
       "name": "Sigrid",
       "rank": "S",
+      "specialty": "attack",
       "icons": [
         "IconRole66",
         "IconRole66_01"
@@ -898,6 +956,7 @@
       "id": 1601,
       "name": "Sunbringer",
       "rank": "S",
+      "specialty": "armorer",
       "icons": [
         "IconRole1601",
         "IconRole1601_01"
@@ -907,6 +966,7 @@
       "id": 1611,
       "name": "Claret",
       "rank": "S",
+      "specialty": "armorer",
       "icons": [
         "IconRole1611"
       ]
@@ -915,6 +975,7 @@
       "id": 1621,
       "name": "Roxy",
       "rank": "S",
+      "specialty": "stun",
       "icons": [
         "IconRole68"
       ]
@@ -923,6 +984,7 @@
       "id": 1631,
       "name": "Severian",
       "rank": "S",
+      "specialty": "attack",
       "icons": [
         "IconRole1631",
         "IconRole1631_01"
@@ -932,6 +994,7 @@
       "id": 1641,
       "name": "Phoenix",
       "rank": "S",
+      "specialty": "anomaly",
       "icons": [
         "IconRole1641",
         "IconRole1641_01",
@@ -942,6 +1005,7 @@
       "id": 1651,
       "name": "Kafka",
       "rank": "S",
+      "specialty": "anomaly",
       "icons": [
         "IconRole1651"
       ]
@@ -950,11 +1014,12 @@
       "id": 1661,
       "name": "Robin",
       "rank": "S",
+      "specialty": "defense",
       "icons": [
         "IconRole1661",
         "IconRole1661_01"
       ]
     }
   ],
-  "updated_at": "2026-12-24T23:39:36+00:00"
+  "updated_at": "2026-12-25T23:36:23+00:00"
 }
