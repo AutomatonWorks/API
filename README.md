@@ -39,7 +39,7 @@ Everything with a start and an end is split by what it is, one list each. All se
 | `quests` | Story quests with a time window, like the extra rewards for clearing a new Archon Quest early |
 | `tcg` | Genius Invokation TCG events (Heated Battle Mode, The Forge Realm's Temper), each titled `TCG: <name>` so one "tcg" filter drops them all |
 
-Miliastra Wonderland's seasons, pass, Event Odes, Miliastra Shop and Starlight Voyage are left out.
+Miliastra Wonderland's seasons, pass, Event Odes, Miliastra Shop and Starlight Voyage are left out. The exception is a "Wonderland Treasures" Event Ode with a Primogem reward for playing in its cosmetics: it's in `events`, ending when that reward does.
 
 Each item has `id`, `title`, `start`, `end` and `post_id` (the HoYoLAB post it came from). Events no post mentions come from HoYoLAB's in-game event calendar and have `post_id: null`.
 
