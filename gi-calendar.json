@@ -3,7 +3,7 @@
   "schema": 2,
   "game": "gi",
   "version": "7.3",
-  "revision": 5,
+  "revision": 6,
   "name": "The World She Loves",
   "patch": {
     "start": 1797372000,
@@ -27,6 +27,17 @@
         "utc": 1801000800
       },
       "post_id": "47800507"
+    },
+    {
+      "id": "wonderland-treasures-a-game-of-formation-and-finesse",
+      "title": "Wonderland Treasures: A Game of Formation and Finesse",
+      "start": {
+        "utc": 1797372000
+      },
+      "end": {
+        "server": "2027-01-25T03:59"
+      },
+      "post_id": "47800063"
     },
     {
       "id": "a-study-in-divergence",
@@ -149,5 +160,5 @@
     }
   ],
   "new_stages": [],
-  "updated_at": "2026-12-28T02:46:53+00:00"
+  "updated_at": "2026-12-29T01:06:30+00:00"
 }
