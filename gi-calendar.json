@@ -3,7 +3,7 @@
   "schema": 2,
   "game": "gi",
   "version": "7.3",
-  "revision": 7,
+  "revision": 8,
   "name": "The World She Loves",
   "patch": {
     "start": 1797372000,
@@ -82,6 +82,17 @@
         "server": "2027-01-11T03:59"
       },
       "post_id": "47959592"
+    },
+    {
+      "id": "the-wind-s-refrain-the-flower-s-name",
+      "title": "The Wind's Refrain, the Flower's Name",
+      "start": {
+        "server": "2026-12-31T10:00"
+      },
+      "end": {
+        "server": "2027-01-18T03:59"
+      },
+      "post_id": null
     }
   ],
   "banners": [
@@ -149,5 +160,5 @@
     }
   ],
   "new_stages": [],
-  "updated_at": "2026-12-30T03:28:47+00:00"
+  "updated_at": "2026-12-31T03:38:48+00:00"
 }
