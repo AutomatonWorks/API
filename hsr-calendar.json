@@ -3,7 +3,7 @@
   "schema": 2,
   "game": "hsr",
   "version": "4.8",
-  "revision": 2,
+  "revision": 3,
   "name": "Traveler from the Film Reel",
   "patch": {
     "start": 1797976800,
@@ -216,6 +216,100 @@
   ],
   "quests": [],
   "tcg": [],
+  "banner_phases": [
+    {
+      "version": "4.8",
+      "name": null,
+      "start": {
+        "utc": 1797976800
+      },
+      "end": {
+        "server": "2027-01-13T11:59"
+      },
+      "characters": {
+        "five": [
+          "Robin • Summeretto"
+        ],
+        "four": [
+          "Natasha",
+          "Pela",
+          "Hanya"
+        ]
+      },
+      "weapons": {
+        "five": [
+          "Rise and Sing"
+        ],
+        "four": [
+          "Make the World Clamor",
+          "Resolution Shines As Pearls of Sweat",
+          "Concert for Two"
+        ]
+      }
+    },
+    {
+      "version": "4.8",
+      "name": null,
+      "start": {
+        "utc": 1797976800
+      },
+      "end": {
+        "utc": 1801425540
+      },
+      "characters": {
+        "five": [
+          "Ellen",
+          "Astra Yao"
+        ],
+        "four": [
+          "Natasha",
+          "Pela",
+          "Hanya"
+        ]
+      },
+      "weapons": {
+        "five": [
+          "No Shifts on Rainy Days",
+          "Shine Bright Like Her"
+        ],
+        "four": [
+          "Make the World Clamor",
+          "Resolution Shines As Pearls of Sweat",
+          "Concert for Two"
+        ]
+      }
+    },
+    {
+      "version": "4.8",
+      "name": null,
+      "start": {
+        "server": "2027-01-13T12:00"
+      },
+      "end": {
+        "utc": 1801425540
+      },
+      "characters": {
+        "five": [
+          "Aventurine • Waveflair"
+        ],
+        "four": [
+          "Natasha",
+          "Pela",
+          "Hanya"
+        ]
+      },
+      "weapons": {
+        "five": [
+          "Summer Rides the Surf"
+        ],
+        "four": [
+          "Make the World Clamor",
+          "Resolution Shines As Pearls of Sweat",
+          "Concert for Two"
+        ]
+      }
+    }
+  ],
   "new_stages": [],
-  "updated_at": "2026-12-23T23:39:58+00:00"
+  "updated_at": "2027-01-01T03:18:55+00:00"
 }
