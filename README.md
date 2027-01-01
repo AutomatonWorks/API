@@ -43,6 +43,17 @@ Miliastra Wonderland's seasons, pass, Event Odes, Miliastra Shop and Starlight V
 
 Each item has `id`, `title`, `start`, `end` and `post_id` (the HoYoLAB post it came from). Events no post mentions come from HoYoLAB's in-game event calendar and have `post_id: null`.
 
+## Banner phases
+
+`banner_phases` says who is in each banner, running or announced. `banners` only has the titles and dates. Banners that share their dates are one item:
+
+- `version`: the game version, `""` if unknown.
+- `start` and `end`: in the same forms as everything else, `null` while nobody has given the date.
+- `characters` and `weapons`: the boosted ones, as `five` (5-star, S-Rank) and `four` (4-star, A-Rank) lists of names. Weapons are W-Engines in ZZZ and Light Cones in HSR.
+- `name`: only for a banner that isn't one of the usual ones, like Genshin's Chronicled Wish. `null` otherwise.
+
+It comes from the HoYoLAB banner notices and from Ennead's calendar, which lists some phases weeks before. The notice wins when they disagree.
+
 ## New stages
 
 `new_stages` lists the farmable stages the current version's notes add, ZZZ only for now (`[]` otherwise). Each has `type` (`notorious_hunt`, `expert_challenge` or `area_patrol`), `name` as the notes write it (not always the in-game name) and `text`, the line it came from.
