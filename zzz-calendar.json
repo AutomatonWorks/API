@@ -3,7 +3,7 @@
   "schema": 2,
   "game": "zzz",
   "version": "3.4",
-  "revision": 14,
+  "revision": 15,
   "name": "The Finality of the Day",
   "patch": {
     "start": 1796162400,
@@ -415,6 +415,124 @@
   ],
   "quests": [],
   "tcg": [],
+  "banner_phases": [
+    {
+      "version": "3.4",
+      "name": null,
+      "start": {
+        "utc": 1796162400
+      },
+      "end": {
+        "server": "2027-01-12T14:59"
+      },
+      "characters": {
+        "five": [
+          "Sunbringer",
+          "Robin"
+        ],
+        "four": [
+          "Ben",
+          "Lucy"
+        ]
+      },
+      "weapons": {
+        "five": [
+          "Dragonfire Mirage",
+          "Iridescent Starsong"
+        ],
+        "four": [
+          "Big Cylinder",
+          "Kaboom the Cannon"
+        ]
+      }
+    },
+    {
+      "version": "3.4",
+      "name": null,
+      "start": {
+        "server": "2027-01-01T12:00"
+      },
+      "end": {
+        "server": "2027-01-12T14:59"
+      },
+      "characters": {
+        "five": [
+          "Alice"
+        ],
+        "four": [
+          "Piper",
+          "Seth"
+        ]
+      },
+      "weapons": {
+        "five": [
+          "Practiced Perfection"
+        ],
+        "four": [
+          "Roaring Ride",
+          "Peacekeeper - Specialized"
+        ]
+      }
+    },
+    {
+      "version": "3.4",
+      "name": null,
+      "start": {
+        "server": "2027-01-01T12:00"
+      },
+      "end": {
+        "server": "2027-01-21T14:59"
+      },
+      "characters": {
+        "five": [
+          "Kafka"
+        ],
+        "four": [
+          "Piper",
+          "Seth"
+        ]
+      },
+      "weapons": {
+        "five": [
+          "Requiem Araneae"
+        ],
+        "four": [
+          "Roaring Ride",
+          "Peacekeeper - Specialized"
+        ]
+      }
+    },
+    {
+      "version": "3.5",
+      "name": null,
+      "start": {
+        "utc": 1799791200
+      },
+      "end": {
+        "server": "2027-02-03T11:59"
+      },
+      "characters": {
+        "five": [
+          "Cecilia",
+          "Vivian"
+        ],
+        "four": [
+          "Anton",
+          "Corin"
+        ]
+      },
+      "weapons": {
+        "five": [
+          "Seadream Pearl",
+          "Flight of Fancy"
+        ],
+        "four": [
+          "Drill Rig - Red Axis",
+          "Housekeeper"
+        ]
+      }
+    }
+  ],
   "new_stages": [
     {
       "type": "notorious_hunt",
@@ -1111,5 +1229,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-31T03:38:14+00:00"
+  "updated_at": "2027-01-01T03:17:36+00:00"
 }

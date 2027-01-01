@@ -3,7 +3,7 @@
   "schema": 2,
   "game": "gi",
   "version": "7.3",
-  "revision": 8,
+  "revision": 9,
   "name": "The World She Loves",
   "patch": {
     "start": 1797372000,
@@ -128,6 +128,39 @@
         "server": "2027-01-05T17:59"
       },
       "post_id": "47788145"
+    },
+    {
+      "id": "angel-s-reverie",
+      "title": "Angel's Reverie",
+      "start": {
+        "server": "2027-01-05T18:00"
+      },
+      "end": {
+        "server": "2027-01-26T14:59"
+      },
+      "post_id": "48001187"
+    },
+    {
+      "id": "epitome-invocation",
+      "title": "Epitome Invocation",
+      "start": {
+        "server": "2027-01-05T18:00"
+      },
+      "end": {
+        "server": "2027-01-26T14:59"
+      },
+      "post_id": "48001187"
+    },
+    {
+      "id": "the-northerly-wind-s-song-of-triumph",
+      "title": "The Northerly Wind's Song of Triumph",
+      "start": {
+        "server": "2027-01-05T18:00"
+      },
+      "end": {
+        "server": "2027-01-26T14:59"
+      },
+      "post_id": "48001187"
     }
   ],
   "store": [],
@@ -157,8 +190,89 @@
         "utc": 1801000800
       },
       "post_id": "47788143"
+    },
+    {
+      "id": "tcg-heated-battle-mode-automatic-artistry",
+      "title": "TCG: Heated Battle Mode: Automatic Artistry",
+      "start": {
+        "server": "2027-01-02T10:00"
+      },
+      "end": {
+        "server": "2027-01-18T03:59"
+      },
+      "post_id": "47999349"
+    }
+  ],
+  "banner_phases": [
+    {
+      "version": "7.3",
+      "name": null,
+      "start": {
+        "utc": 1797372000
+      },
+      "end": {
+        "server": "2027-01-05T17:59"
+      },
+      "characters": {
+        "five": [
+          "Anastasya",
+          "Danica"
+        ],
+        "four": [
+          "Alyosha",
+          "Layla",
+          "Sucrose"
+        ]
+      },
+      "weapons": {
+        "five": [
+          "Silverdawn",
+          "Torrents of Spring"
+        ],
+        "four": [
+          "Breezeborne Refrain",
+          "Lion's Roar",
+          "Rainslasher",
+          "Favonius Lance",
+          "Sacrificial Fragments"
+        ]
+      }
+    },
+    {
+      "version": "7.3",
+      "name": null,
+      "start": {
+        "server": "2027-01-05T18:00"
+      },
+      "end": {
+        "server": "2027-01-26T14:59"
+      },
+      "characters": {
+        "five": [
+          "Nicole",
+          "Varka"
+        ],
+        "four": [
+          "Prune",
+          "Thoma",
+          "Noelle"
+        ]
+      },
+      "weapons": {
+        "five": [
+          "Angelos' Heptades",
+          "Gest of the Mighty Wolf"
+        ],
+        "four": [
+          "The Alley Flash",
+          "Wine and Song",
+          "Alley Hunter",
+          "Favonius Greatsword",
+          "Dragon's Bane"
+        ]
+      }
     }
   ],
   "new_stages": [],
-  "updated_at": "2026-12-31T03:38:48+00:00"
+  "updated_at": "2027-01-01T03:18:25+00:00"
 }
